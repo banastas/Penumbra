@@ -1,0 +1,18 @@
+{
+  "P01": {"head_top": [279.4, 918.5, true]},
+  "P02": {"head_top": [560.2, 664.2, true]},
+  "P03": {"head_top": [691.8, 695.5, true]},
+  "P04": {"head_top": [655.0, 654.5, true]},
+  "P05": {"head_top": [538.5, 742.9, true]},
+  "P06": {"head_top": [460.6, 642.1, true]},
+  "P07": {"head_top": [471.2, 749.6, true]},
+  "P08": {"head_top": [255.5, 763.1, true]},
+  "P09": {"head_top": [557.5, 708.5, true]},
+  "P10": {"head_top": [568.7, 665.0, true]},
+  "P11": {"head_top": [487.0, 738.0, true]},
+  "P12": {"head_top": [569.6, 596.8, true]},
+  "P13": {"head_top": [620.0, 668.0, true]},
+  "P14": {"head_top": [293.0, 863.8, false, "only head and shoulders are in frame, so the figure's long axis cannot be checked; marked the highest point of the dome, whose edge is soft and low-contrast"]},
+  "P15": {"head_top": [586.3, 654.9, true]},
+  "P16": {"head_top": [573.8, 709.0, true]}
+}

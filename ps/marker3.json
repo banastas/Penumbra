@@ -1,0 +1,18 @@
+{
+  "P01": {"head_top": [280.0, 918.5, true]},
+  "P02": {"head_top": [560.3, 664.4, true]},
+  "P03": {"head_top": [692.0, 695.6, true]},
+  "P04": {"head_top": [653.8, 654.8, false, "two-lobed head-and-pack outline on a leaning shadow; marked the higher left lobe, but where the long axis crosses the outline is uncertain by several px in x"]},
+  "P05": {"head_top": [538.6, 743.2, true]},
+  "P06": {"head_top": [460.0, 642.0, true]},
+  "P07": {"head_top": [471.8, 750.2, true]},
+  "P08": {"head_top": [255.6, 762.4, true]},
+  "P09": {"head_top": [556.2, 708.2, false, "two-lobed head-and-pack outline; marked the higher left lobe, but where the long axis crosses the outline is uncertain by several px in x"]},
+  "P10": {"head_top": [568.9, 665.0, true]},
+  "P11": {"head_top": [487.1, 738.5, true]},
+  "P12": {"head_top": [569.3, 597.5, true]},
+  "P13": {"head_top": [620.3, 667.8, true]},
+  "P14": {"head_top": [293.8, 863.8, false, "only head and shoulders in frame, so the long axis is not well defined; broad dome with a wide soft edge, x uncertain by about 5 px, y by about 1.5 px"]},
+  "P15": {"head_top": [587.0, 655.0, true]},
+  "P16": {"head_top": [575.0, 709.9, true]}
+}

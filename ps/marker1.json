@@ -1,0 +1,18 @@
+{
+  "P01": {"head_top": [278.8, 917.9, true]},
+  "P02": {"head_top": [560.2, 664.0, true]},
+  "P03": {"head_top": [692.0, 695.6, true]},
+  "P04": {"head_top": [653.8, 654.5, false, "two bumps on the outline; marked the higher left (helmet) bump, the lower right bump peaks near (692, 661)"]},
+  "P05": {"head_top": [538.0, 743.1, true]},
+  "P06": {"head_top": [460.5, 641.8, true]},
+  "P07": {"head_top": [471.2, 749.9, true]},
+  "P08": {"head_top": [255.8, 763.5, true]},
+  "P09": {"head_top": [557.5, 708.8, false, "two bumps on the outline; marked the higher left (helmet) bump, the lower right bump peaks near (590, 714)"]},
+  "P10": {"head_top": [567.8, 665.4, true]},
+  "P11": {"head_top": [487.0, 738.3, true]},
+  "P12": {"head_top": [569.2, 596.8, true]},
+  "P13": {"head_top": [620.8, 668.0, true]},
+  "P14": {"head_top": [293.5, 863.2, false, "only head and shoulders in frame so the long axis is uncertain; top is broad and flat (x about 288 to 300) with a soft edge"]},
+  "P15": {"head_top": [586.2, 655.8, true]},
+  "P16": {"head_top": [573.8, 709.4, true]}
+}
