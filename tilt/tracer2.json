@@ -1,0 +1,29 @@
+{"points": [
+{"x": 1900, "y": 6706, "sure": true, "near": false},
+{"x": 2200, "y": 6716, "sure": true, "near": false},
+{"x": 2500, "y": 6721, "sure": true, "near": false},
+{"x": 2900, "y": 6724, "sure": true, "near": false},
+{"x": 3200, "y": 6720, "sure": true, "near": false},
+{"x": 3600, "y": 6716, "sure": true, "near": false},
+{"x": 3900, "y": 6705, "sure": true, "near": false},
+{"x": 4200, "y": 6696, "sure": true, "near": false},
+{"x": 4800, "y": 6700, "sure": false, "near": false},
+{"x": 8520, "y": 6726, "sure": true, "near": false},
+{"x": 8760, "y": 6726, "sure": true, "near": false},
+{"x": 9000, "y": 6726, "sure": true, "near": false},
+{"x": 9700, "y": 6738, "sure": true, "near": false},
+{"x": 10000, "y": 6756, "sure": true, "near": false},
+{"x": 10250, "y": 6762, "sure": true, "near": false},
+{"x": 10750, "y": 6728, "sure": false, "near": true},
+{"x": 11000, "y": 6740, "sure": false, "near": true},
+{"x": 11700, "y": 6775, "sure": true, "near": false},
+{"x": 12000, "y": 6788, "sure": true, "near": false},
+{"x": 12250, "y": 6790, "sure": true, "near": false}
+],
+"hidden": [
+[4400, 4660, "lander leg (left, gold foil)"],
+[4900, 8460, "lander descent stage, struts, astronaut and equipment"],
+[8570, 8690, "upright foil sheet on a pole"],
+[8860, 8900, "thin instrument staff on tripod"]
+],
+"notes": "Photograph ground area spans about x=1790 to x=12370 (frame-edge strips just outside). Readings taken from PPS 2 close-ups, about +/-4 picture px in y. Skyline is sharp everywhere, not blurred. Small rocks poke above the line at about x=2760 (top y~6700), x=9250-9350 (y~6696) and x=9520 (y~6700); points were placed beside them, not on them. Left of the lander the line is near level at y~6706-6724 then rises to ~6695 by x=4200-4800. The point at 4800 sits in a narrow gap between the lander leg and a strut, hence sure=false. Right of the lander the line is flat at ~6726 to x=9400, sags to ~6762 at x=10250, rises over a broad low rocky-textured hump cresting ~6728 at x=10700-10800 (looks like a raised rim nearer than the true horizon, so flagged near=true/sure=false; the judgement near-vs-far is uncertain, the y values themselves are good), then falls to ~6790 at the right edge. Overall the right side ends about 60-80 px lower than the left."}

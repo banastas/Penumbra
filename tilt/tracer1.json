@@ -1,0 +1,30 @@
+{"points": [
+{"x": 1850, "y": 6717, "sure": true, "near": false},
+{"x": 2100, "y": 6715, "sure": true, "near": false},
+{"x": 2500, "y": 6723, "sure": true, "near": false},
+{"x": 2760, "y": 6695, "sure": true, "near": true},
+{"x": 3100, "y": 6723, "sure": true, "near": false},
+{"x": 3500, "y": 6721, "sure": true, "near": false},
+{"x": 3900, "y": 6707, "sure": true, "near": false},
+{"x": 4300, "y": 6691, "sure": true, "near": false},
+{"x": 4760, "y": 6695, "sure": false, "near": false},
+{"x": 8500, "y": 6731, "sure": true, "near": false},
+{"x": 8750, "y": 6729, "sure": true, "near": false},
+{"x": 9100, "y": 6731, "sure": true, "near": false},
+{"x": 9620, "y": 6731, "sure": true, "near": false},
+{"x": 9900, "y": 6749, "sure": true, "near": false},
+{"x": 10300, "y": 6765, "sure": true, "near": false},
+{"x": 10700, "y": 6727, "sure": true, "near": true},
+{"x": 11100, "y": 6741, "sure": false, "near": true},
+{"x": 11500, "y": 6775, "sure": true, "near": false},
+{"x": 11900, "y": 6785, "sure": true, "near": false},
+{"x": 12250, "y": 6795, "sure": true, "near": false}
+],
+"hidden": [
+[4420, 4650, "left front landing leg of the spacecraft"],
+[4880, 8380, "spacecraft descent stage, astronaut and equipment"],
+[8380, 8440, "right landing leg"],
+[8560, 8700, "upright foil sheet on a pole"],
+[8850, 8900, "thin staff / stand with a small box on top"]
+],
+"notes": "Photograph spans roughly x 1650-12370 (dark frame-edge bands outside that); points kept inside. y read at PPS 2 as the mid-brightness sky/ground transition, about +-3 px. x=2760 is a small rock/mound sticking ~25 px above the skyline. Boulders also sit on the skyline at x 9240-9380 and 9480-9540 (tops near y 6690-6705); not marked, points taken beside them. The hump at x ~10450-11100 (crest ~6727 at 10700, rocks visible on it) looks like a nearer rise or crater rim, flagged near; that call is a judgement, not certain. Left of the spacecraft the skyline climbs from ~6722 at x 3500 to ~6691 at x 4100-4400; could also be a nearer rise but left as near=false. x=4760 is a short gap between the landing leg and spacecraft hardware, boundary low-contrast, so sure=false."}
