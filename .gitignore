@@ -1,0 +1,13 @@
+# Scans and working images stay out of Git (size, and they are other people's files)
+/dl/
+/dl2/
+/pan/
+/ppl/
+/lro/
+/raw*/
+/work/
+/work2/
+*.bmp
+*.tif
+.DS_Store
+__pycache__/
