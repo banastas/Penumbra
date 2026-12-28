@@ -1,0 +1,8 @@
+{"G": {"grip": [8712, 7905, true],
+       "grip_shadow": [6467, 8629, true],
+       "loop": [8911, 8575, true],
+       "loop_shadow": [7560, 8924, false, "loop shadow is a thin wedge about 150 px long; I took the midpoint of the line I read as the top bar, but the wedge tip at about (7487, 8921) is the alternative"]},
+ "H": {"cloth_top": [5170, 3630, false, "flag is out of focus and the pole-side end of the top edge is dim; x could be off by about 40 px"],
+       "cloth_top_shadow": [2487, 5529, true],
+       "cloth_corner": [5432, 4215, true],
+       "cloth_corner_shadow": [2895, 5790, false, "blurred shadow edge and limp cloth; the corner is the bulge on the lower near end of the shadow, good to about 30 px"]}}

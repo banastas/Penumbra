@@ -1,0 +1,8 @@
+{"G": {"grip": [8712, 7907, true],
+ "grip_shadow": [6468, 8630, true],
+ "loop": [8912, 8577, true],
+ "loop_shadow": [7500, 8928, true]},
+ "H": {"cloth_top": [5170, 3628, false, "flag out of focus; left (pole-side) end of top edge is dark and its extent is uncertain, top is close to the blurred foreground structure"],
+ "cloth_top_shadow": [2488, 5533, false, "taken as middle of the far (left) short end of the cloth shadow; edge is soft and which exact point of the end corresponds to mid-top is +/-40 px"],
+ "cloth_corner": [5425, 4215, true],
+ "cloth_corner_shadow": [2880, 5785, false, "taken as rounded lower-right corner of the cloth shadow blob (fly side, near end); corner is rounded and soft, +/-40 px"]}}

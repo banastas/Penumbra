@@ -1,0 +1,8 @@
+{"G": {"grip": [8712, 7908, true],
+"grip_shadow": [6475, 8627, false, "far-left thick end of the shadow is clearly the grip (spans about x 6335-6610); where the grip ends and the pole shadow begins is gradual, so the middle is uncertain by roughly +/-70 px along the shadow"],
+"loop": [8915, 8572, true],
+"loop_shadow": [7493, 8922, false, "loop shadow is a faint thin open outline projecting left from the body shadow; far-left tip taken as the loop top, soft edge, about +/-20 px"]},
+"H": {"cloth_top": [5190, 3632, false, "flag is out of focus and partly furled; top edge taken as the top of the white stripe area spanning about x 5100-5290, blur about +/-30 px"],
+"cloth_top_shadow": [2485, 5558, false, "taken as the middle of the far-left end of the cloth shadow blob (the end farthest from the pole base); edges are soft and the mapping of the top edge onto this end is inferred, about +/-60 px"],
+"cloth_corner": [5428, 4205, false, "out of focus; corner of the bottom red stripe on the right side, about +/-25 px"],
+"cloth_corner_shadow": [2890, 5778, false, "pole shadow runs along the upper edge of the blob, so the free edge is the lower edge; chose the lower bulge near the pole-ward end of the blob as the free lower corner; soft shape, could be off by 100 px or more along the blob"]}}

@@ -1,0 +1,1294 @@
+{
+ "5920": {
+  "sets": {
+   "me": {
+    "el": 21.700622463491893,
+    "lo": 19.653940978585503,
+    "hi": 23.918690466032043,
+    "pts": [
+     [
+      5190,
+      3640
+     ],
+     [
+      2430,
+      5555
+     ],
+     [
+      5420,
+      4200
+     ],
+     [
+      2890,
+      5785
+     ]
+    ],
+    "sure": null,
+    "notes": null
+   },
+   "m4": {
+    "el": 17.394474910445442,
+    "lo": 15.761385041309305,
+    "hi": 19.13865628934768,
+    "pts": [
+     [
+      5170,
+      3628
+     ],
+     [
+      2488,
+      5533
+     ],
+     [
+      5425,
+      4215
+     ],
+     [
+      2880,
+      5785
+     ]
+    ],
+    "sure": [
+     false,
+     false,
+     true,
+     false
+    ],
+    "notes": [
+     "flag out of focus; left (pole-side) end of top edge is dark and its extent is uncertain, top is close to the blurred foreground structure",
+     "taken as middle of the far (left) short end of the cloth shadow; edge is soft and which exact point of the end corresponds to mid-top is +/-40 px",
+     null,
+     "taken as rounded lower-right corner of the cloth shadow blob (fly side, near end); corner is rounded and soft, +/-40 px"
+    ]
+   },
+   "m5": {
+    "el": 18.666791277721597,
+    "lo": 16.959440597720874,
+    "hi": 20.50461261080923,
+    "pts": [
+     [
+      5170,
+      3630
+     ],
+     [
+      2487,
+      5529
+     ],
+     [
+      5432,
+      4215
+     ],
+     [
+      2895,
+      5790
+     ]
+    ],
+    "sure": [
+     false,
+     true,
+     true,
+     false
+    ],
+    "notes": [
+     "flag is out of focus and the pole-side end of the top edge is dim; x could be off by about 40 px",
+     null,
+     null,
+     "blurred shadow edge and limp cloth; the corner is the bulge on the lower near end of the shadow, good to about 30 px"
+    ]
+   },
+   "m6": {
+    "el": 17.111927615314833,
+    "lo": 15.46866757162337,
+    "hi": 18.861714697053525,
+    "pts": [
+     [
+      5190,
+      3632
+     ],
+     [
+      2485,
+      5558
+     ],
+     [
+      5428,
+      4205
+     ],
+     [
+      2890,
+      5778
+     ]
+    ],
+    "sure": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "notes": [
+     "flag is out of focus and partly furled; top edge taken as the top of the white stripe area spanning about x 5100-5290, blur about +/-30 px",
+     "taken as the middle of the far-left end of the cloth shadow blob (the end farthest from the pole base); edges are soft and the mapping of the top edge onto this end is inferred, about +/-60 px",
+     "out of focus; corner of the bottom red stripe on the right side, about +/-25 px",
+     "pole shadow runs along the upper edge of the blob, so the free edge is the lower edge; chose the lower bulge near the pole-ward end of the blob as the free lower corner; soft shape, could be off by 100 px or more along the blob"
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 4.5886948481770595,
+   "median": 18.03063309408352,
+   "flagged": true,
+   "fresh_spread": 1.5548636624067633
+  }
+ },
+ "5931": {
+  "sets": {
+   "me": {
+    "el": 17.339858920629585,
+    "lo": 15.914195321229457,
+    "hi": 18.763468466426687,
+    "pts": [
+     [
+      8710,
+      7912
+     ],
+     [
+      6468,
+      8630
+     ],
+     [
+      8910,
+      8579
+     ],
+     [
+      7500,
+      8936
+     ]
+    ],
+    "sure": null,
+    "notes": null
+   },
+   "m4": {
+    "el": 16.883365902960694,
+    "lo": 15.469059056249062,
+    "hi": 18.313451510908376,
+    "pts": [
+     [
+      8712,
+      7907
+     ],
+     [
+      6468,
+      8630
+     ],
+     [
+      8912,
+      8577
+     ],
+     [
+      7500,
+      8928
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "m5": {
+    "el": 17.66740197223704,
+    "lo": 16.207187668500712,
+    "hi": 19.086571888635195,
+    "pts": [
+     [
+      8712,
+      7905
+     ],
+     [
+      6467,
+      8629
+     ],
+     [
+      8911,
+      8575
+     ],
+     [
+      7560,
+      8924
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     "loop shadow is a thin wedge about 150 px long; I took the midpoint of the line I read as the top bar, but the wedge tip at about (7487, 8921) is the alternative"
+    ]
+   },
+   "m6": {
+    "el": 16.677198316471458,
+    "lo": 15.26680754763595,
+    "hi": 18.10274241805009,
+    "pts": [
+     [
+      8712,
+      7908
+     ],
+     [
+      6475,
+      8627
+     ],
+     [
+      8915,
+      8572
+     ],
+     [
+      7493,
+      8922
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     false
+    ],
+    "notes": [
+     null,
+     "far-left thick end of the shadow is clearly the grip (spans about x 6335-6610); where the grip ends and the pole shadow begins is gradual, so the middle is uncertain by roughly +/-70 px along the shadow",
+     null,
+     "loop shadow is a faint thin open outline projecting left from the body shadow; far-left tip taken as the loop top, soft edge, about +/-20 px"
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 0.9902036557655833,
+   "median": 17.11161241179514,
+   "flagged": false,
+   "fresh_spread": 0.9902036557655833
+  }
+ },
+ "9011": {
+  "sets": {
+   "me": {
+    "el": 16.8721946781198,
+    "lo": 14.629870781813883,
+    "hi": 18.966574861759142,
+    "pts": [
+     [
+      3868,
+      6553
+     ],
+     [
+      7094,
+      7508
+     ],
+     [
+      4112,
+      7028
+     ],
+     [
+      6220,
+      7670
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     4.905537490878524,
+     88.17985567779868,
+     9.899272635880216,
+     20.57766219172408
+    ]
+   },
+   "m1": {
+    "el": 16.81010225286754,
+    "lo": 14.586151297487772,
+    "hi": 18.900851500198232,
+    "pts": [
+     [
+      3870,
+      6553
+     ],
+     [
+      7094,
+      7506
+     ],
+     [
+      4115,
+      7030
+     ],
+     [
+      6228,
+      7673
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "no separate top-arm shadow visible; staff shadow thins to dots and stops at a ridge crest, so this is only the last visible shadow point; true point may be hidden past the crest or lie back along the staff shadow line",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     4.015479746615804,
+     88.35436284388737,
+     11.900184493982637,
+     12.254497669033986
+    ]
+   },
+   "m2": {
+    "el": 12.458467004380775,
+    "lo": 10.663429152572432,
+    "hi": 14.55075265141818,
+    "pts": [
+     [
+      3868,
+      6552
+     ],
+     [
+      7230,
+      7492
+     ],
+     [
+      4114,
+      7030
+     ],
+     [
+      6241,
+      7673
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "not visible: staff shadow fades to dots and stops at about (7093,7506) on a ridge crest; point is extrapolated from arm length and shadow direction, could be off by 150+ px",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     5.731479747692078,
+     225.07263672203408,
+     10.93744996197612,
+     1.0831835783695236
+    ]
+   },
+   "m3": {
+    "el": 11.255387387171927,
+    "lo": 9.62983290571704,
+    "hi": 13.220300543826255,
+    "pts": [
+     [
+      3869,
+      6555
+     ],
+     [
+      7235,
+      7487
+     ],
+     [
+      4114,
+      7030
+     ],
+     [
+      6227,
+      7673
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "not visible: staff shadow dots stop at a ridge crest near (7095,7505) and the rest is hidden behind it / in terrain shade; arm points toward the sun so its shadow lies along the staff shadow line just short of the tip; position extrapolated",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     2.7428204074216898,
+     230.59478807472652,
+     10.93744996197612,
+     13.25270566575451
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 5.6168072909478735,
+   "median": 14.634284628624158,
+   "flagged": true,
+   "fresh_spread": 5.554714865695614,
+   "true": 20.46121833026339,
+   "median_err": -5.826933701639231
+  }
+ },
+ "9012": {
+  "sets": {
+   "me": {
+    "el": 13.853942294526654,
+    "lo": 13.301418882117844,
+    "hi": 14.172845697240906,
+    "pts": [
+     [
+      7930,
+      6988
+     ],
+     [
+      3764,
+      7858
+     ],
+     [
+      8250,
+      7405
+     ],
+     [
+      5600,
+      7942
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     8.898490672853207,
+     42.508990371993896,
+     5.818486463480518,
+     15.342219532862268
+    ]
+   },
+   "m1": {
+    "el": 13.923280790685176,
+    "lo": 13.385540426773838,
+    "hi": 14.220182443536837,
+    "pts": [
+     [
+      7932,
+      6990
+     ],
+     [
+      3816,
+      7853
+     ],
+     [
+      8250,
+      7405
+     ],
+     [
+      5602,
+      7942
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     6.1414376436737745,
+     9.913479400902938,
+     5.818486463480518,
+     17.323306551898728
+    ]
+   },
+   "m2": {
+    "el": 13.961743429834081,
+    "lo": 13.473682092973451,
+    "hi": 14.210853865210598,
+    "pts": [
+     [
+      7930,
+      6992
+     ],
+     [
+      3817,
+      7854
+     ],
+     [
+      8249,
+      7406
+     ],
+     [
+      5572,
+      7940
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     "arm shadow runs almost along the staff shadow (thick stretch x 5370-5602); free end taken near its right end, +/-40 px along the line"
+    ],
+    "mark_err_px": [
+     7.419160529527921,
+     11.026169642499775,
+     4.482260292906878,
+     12.823871022281311
+    ]
+   },
+   "m3": {
+    "el": 13.898304047811077,
+    "lo": 13.354047130946679,
+    "hi": 14.202213629921856,
+    "pts": [
+     [
+      7934,
+      6991
+     ],
+     [
+      3815,
+      7853
+     ],
+     [
+      8248,
+      7406
+     ],
+     [
+      5602,
+      7942
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     3.9097537940896823,
+     8.916802276011019,
+     3.5841082931112167,
+     17.323306551898728
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 0.10780113530742774,
+   "median": 13.910792419248127,
+   "flagged": false,
+   "fresh_spread": 0.06343938202300414,
+   "true": 13.83151028809343,
+   "median_err": 0.07928213115469696
+  }
+ },
+ "9013": {
+  "sets": {
+   "me": {
+    "el": 11.279811609635843,
+    "lo": 10.25798870282328,
+    "hi": 12.399894519926328,
+    "pts": [
+     [
+      3705,
+      6298
+     ],
+     [
+      8906,
+      8290
+     ],
+     [
+      4072,
+      6905
+     ],
+     [
+      7310,
+      8266
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     9.149004425004613,
+     259.47921505623157,
+     8.83939197622461,
+     35.67470531671831
+    ]
+   },
+   "m1": {
+    "el": 17.16658467522615,
+    "lo": 15.715321660928389,
+    "hi": 18.61117636654416,
+    "pts": [
+     [
+      3705,
+      6298
+     ],
+     [
+      8612,
+      8296
+     ],
+     [
+      4070,
+      6902
+     ],
+     [
+      7298,
+      8263
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "arm shadow overlaps the staff shadow (thickened stretch x 8612-8905); took the near end of the thickening as the free end because the arm points back toward the sun side; if wrong, the point is the far tip near (8905, 8286)",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     9.149004425004613,
+     34.930546691127454,
+     12.129871678882589,
+     23.682650803696507
+    ]
+   },
+   "m2": {
+    "el": 16.052290897045555,
+    "lo": 14.637480158313496,
+    "hi": 17.507225311998656,
+    "pts": [
+     [
+      3705,
+      6300
+     ],
+     [
+      8634,
+      8292
+     ],
+     [
+      4070,
+      6903
+     ],
+     [
+      7278,
+      8258
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "arm points toward the sun so its shadow overlaps the staff shadow line (thickened stretch x 8604-8907); free end taken near the start of the thickening, +/-50 px along the line",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     8.506140006032663,
+     12.591986007673123,
+     11.571317603801152,
+     7.382876484252063
+    ]
+   },
+   "m3": {
+    "el": 17.034040361670783,
+    "lo": 15.578364996619491,
+    "hi": 18.485016098883044,
+    "pts": [
+     [
+      3705,
+      6300
+     ],
+     [
+      8610,
+      8295
+     ],
+     [
+      4071,
+      6902
+     ],
+     [
+      7295,
+      8261
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "arm points toward the sun so its shadow overlaps the last stretch of the staff shadow (staff tip shadow at about 8907,8287); free end taken where the line starts to thicken, could be off by tens of pixels along the line",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     8.506140006032663,
+     36.77732499316113,
+     11.3354273194675,
+     20.921805881233787
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 5.886773065590308,
+   "median": 16.54316562935817,
+   "flagged": true,
+   "fresh_spread": 1.1142937781805955,
+   "true": 15.41883620688786,
+   "median_err": 1.1243294224703106
+  }
+ },
+ "9014": {
+  "sets": {
+   "me": {
+    "el": 21.824105621335946,
+    "lo": 20.889688859211777,
+    "hi": 22.213127983844842,
+    "pts": [
+     [
+      11383,
+      6820
+     ],
+     [
+      7460,
+      8108
+     ],
+     [
+      11082,
+      7488
+     ],
+     [
+      8770,
+      8218
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     13.376119389769125,
+     22.74832661658336,
+     18.45978668565186,
+     33.09698637168376
+    ]
+   },
+   "m1": {
+    "el": 21.050586365737566,
+    "lo": 19.701051019013544,
+    "hi": 21.908156234839943,
+    "pts": [
+     [
+      11382,
+      6820
+     ],
+     [
+      7453,
+      8109
+     ],
+     [
+      11088,
+      7488
+     ],
+     [
+      8812,
+      8222
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     12.385221210265383,
+     15.792365969020295,
+     21.29758174986614,
+     9.447800721032642
+    ]
+   },
+   "m2": {
+    "el": 20.8344427098297,
+    "lo": 19.44318138879991,
+    "hi": 21.750509895290623,
+    "pts": [
+     [
+      11382,
+      6820
+     ],
+     [
+      7430,
+      8112
+     ],
+     [
+      11098,
+      7484
+     ],
+     [
+      8812,
+      8221
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     12.385221210265383,
+     8.375322965838732,
+     30.921493451557176,
+     9.645817245268411
+    ]
+   },
+   "m3": {
+    "el": 21.064371143988666,
+    "lo": 19.733730085119564,
+    "hi": 21.906457058932624,
+    "pts": [
+     [
+      11382,
+      6820
+     ],
+     [
+      7440,
+      8112
+     ],
+     [
+      11095,
+      7487
+     ],
+     [
+      8812,
+      8222
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     12.385221210265383,
+     5.009676740036255,
+     26.68037440792751,
+     9.447800721032642
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 0.9896629115062474,
+   "median": 21.057478754863116,
+   "flagged": false,
+   "fresh_spread": 0.22992843415896758,
+   "true": 21.576469721348353,
+   "median_err": -0.5189909664852372
+  }
+ },
+ "9015": {
+  "sets": {
+   "me": {
+    "el": 18.008049252361936,
+    "lo": 17.22551608586387,
+    "hi": 18.568039106800203,
+    "pts": [
+     [
+      11670,
+      6345
+     ],
+     [
+      6840,
+      7650
+     ],
+     [
+      11615,
+      6910
+     ],
+     [
+      8480,
+      7726
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     12.496101048801645,
+     47.089344888196614,
+     10.915677614917671,
+     40.17821468312495
+    ]
+   },
+   "m1": {
+    "el": 17.67549119712689,
+    "lo": 16.84624248456219,
+    "hi": 18.294974096658006,
+    "pts": [
+     [
+      11670,
+      6344
+     ],
+     [
+      6797,
+      7648
+     ],
+     [
+      11614,
+      6913
+     ],
+     [
+      8480,
+      7725
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     12.733313009946352,
+     4.122341790147263,
+     9.460200239608712,
+     40.10705491255564
+    ]
+   },
+   "m2": {
+    "el": 17.863813153803218,
+    "lo": 17.10917859381358,
+    "hi": 18.400535710948827,
+    "pts": [
+     [
+      11670,
+      6346
+     ],
+     [
+      6797,
+      7646
+     ],
+     [
+      11615,
+      6912
+     ],
+     [
+      8445,
+      7725
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     false
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     "arm shadow runs almost along the staff shadow (thick stretch x 8190-8455, thin tail to 8487); free end taken near its right end, +/-40 px along the line"
+    ],
+    "mark_err_px": [
+     12.335632234889871,
+     4.859045580773947,
+     10.519512010349956,
+     5.561686172633151
+    ]
+   },
+   "m3": {
+    "el": 17.667555069345322,
+    "lo": 16.836287151254524,
+    "hi": 18.288141261559637,
+    "pts": [
+     [
+      11670,
+      6346
+     ],
+     [
+      6797,
+      7649
+     ],
+     [
+      11615,
+      6912
+     ],
+     [
+      8475,
+      7725
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     12.335632234889871,
+     4.0847754863850705,
+     10.519512010349956,
+     35.11692200072572
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 0.34049418301661305,
+   "median": 17.769652175465055,
+   "flagged": false,
+   "fresh_spread": 0.19625808445789517,
+   "true": 17.809536514250457,
+   "median_err": -0.03988433878540221
+  }
+ },
+ "9016": {
+  "sets": {
+   "me": {
+    "el": 17.42538373968413,
+    "lo": 16.40633195221407,
+    "hi": 18.468084242198554,
+    "pts": [
+     [
+      4893,
+      6090
+     ],
+     [
+      10500,
+      8640
+     ],
+     [
+      4638,
+      6925
+     ],
+     [
+      6588,
+      7903
+     ]
+    ],
+    "sure": null,
+    "notes": null,
+    "mark_err_px": [
+     11.111424559916099,
+     63.81323430435089,
+     6.179984839964834,
+     21.484332637319874
+    ]
+   },
+   "m1": {
+    "el": 17.72857174846824,
+    "lo": 16.707140860204728,
+    "hi": 18.764347446733716,
+    "pts": [
+     [
+      4890,
+      6092
+     ],
+     [
+      10510,
+      8641
+     ],
+     [
+      4636,
+      6925
+     ],
+     [
+      6603,
+      7903
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "arm shadow appears collinear with the staff shadow (no branch); took the far tip of the shadow line, which fades into dots",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     13.213833704291298,
+     53.800580800644475,
+     4.211010095718912,
+     6.587090441492144
+    ]
+   },
+   "m2": {
+    "el": 17.997124465330046,
+    "lo": 16.960292198526176,
+    "hi": 19.040528675002935,
+    "pts": [
+     [
+      4894,
+      6095
+     ],
+     [
+      10470,
+      8637
+     ],
+     [
+      4638,
+      6925
+     ],
+     [
+      6602,
+      7903
+     ]
+    ],
+    "sure": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     "arm points along the sun direction so its shadow lies on the staff shadow line; read as far end of the line (visible end about 10500-10527) set in slightly, +/-40 px along the line",
+     null,
+     null
+    ],
+    "mark_err_px": [
+     8.82354219296622,
+     93.89892441379676,
+     6.179984839964834,
+     7.567620478735123
+    ]
+   },
+   "m3": {
+    "el": 17.333466640337765,
+    "lo": 16.31222901177527,
+    "hi": 18.375125942526324,
+    "pts": [
+     [
+      4892,
+      6095
+     ],
+     [
+      10510,
+      8640
+     ],
+     [
+      4640,
+      6924
+     ],
+     [
+      6602,
+      7904
+     ]
+    ],
+    "sure": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "notes": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "mark_err_px": [
+     10.823137350809047,
+     54.00174463520351,
+     8.33311985464711,
+     7.449582287449282
+    ]
+   }
+  },
+  "summary": {
+   "n": 4,
+   "n_fresh": 3,
+   "spread": 0.6636578249922813,
+   "median": 17.576977744076185,
+   "flagged": false,
+   "fresh_spread": 0.6636578249922813,
+   "true": 17.830570428265446,
+   "median_err": -0.25359268418926106
+  }
+ }
+}

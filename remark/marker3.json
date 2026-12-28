@@ -1,0 +1,38 @@
+{
+  "A": {
+    "top_arm_end": [11382, 6820, true],
+    "top_arm_shadow": [7440, 8112, true],
+    "lower_arm_end": [11095, 7487, true],
+    "lower_arm_shadow": [8812, 8222, true]
+  },
+  "B": {
+    "top_arm_end": [3869, 6555, true],
+    "top_arm_shadow": [7235, 7487, false, "not visible: staff shadow dots stop at a ridge crest near (7095,7505) and the rest is hidden behind it / in terrain shade; arm points toward the sun so its shadow lies along the staff shadow line just short of the tip; position extrapolated"],
+    "lower_arm_end": [4114, 7030, true],
+    "lower_arm_shadow": [6227, 7673, true]
+  },
+  "C": {
+    "top_arm_end": [4892, 6095, true],
+    "top_arm_shadow": [10510, 8640, true],
+    "lower_arm_end": [4640, 6924, true],
+    "lower_arm_shadow": [6602, 7904, true]
+  },
+  "D": {
+    "top_arm_end": [7934, 6991, true],
+    "top_arm_shadow": [3815, 7853, true],
+    "lower_arm_end": [8248, 7406, true],
+    "lower_arm_shadow": [5602, 7942, true]
+  },
+  "E": {
+    "top_arm_end": [11670, 6346, true],
+    "top_arm_shadow": [6797, 7649, true],
+    "lower_arm_end": [11615, 6912, true],
+    "lower_arm_shadow": [8475, 7725, true]
+  },
+  "F": {
+    "top_arm_end": [3705, 6300, true],
+    "top_arm_shadow": [8610, 8295, false, "arm points toward the sun so its shadow overlaps the last stretch of the staff shadow (staff tip shadow at about 8907,8287); free end taken where the line starts to thicken, could be off by tens of pixels along the line"],
+    "lower_arm_end": [4071, 6902, true],
+    "lower_arm_shadow": [7295, 8261, true]
+  }
+}
