@@ -88,3 +88,26 @@ Found automatically on 0 to 22 of 25. They only show where the film was exposed.
 3. Put the ground slope and the base point into the error bars.
 4. Don't measure the width of the light on foreground ground shadows. Use shadows cast by straight man-made edges onto flat man-made surfaces, if any exist.
 5. Measure blur on a solid scene edge at the same distance, not on the cross marks.
+
+## Recheck, December 28: the cross-mark finder fault
+
+While measuring four more frames I found the cross-mark finder had been starting from one fixed centre, although the picture sits at a different height on each scan. Where the start was too far off it locked onto ground texture and reported marks that were not there. `pilot_recheck.py` reruns it from centres confirmed against each picture's bottom edge (for 5850, against the long-armed centre cross seen by eye), then recomputes the skyline and the Sun's height from the original marks. No mark was changed. Numbers: `pilot/recheck.json`.
+
+| Frame | Marks found, before | Marks found, after | Centre moved by |
+|---|---|---|---|
+| 5850 | 7 | 7 | 470 px |
+| 5874 | 0 | 9 | about 600 px from the assumed centre |
+| 5886 | 6 | 25 | 1,255 px |
+| 5910 | 10 | 22 | 944 px |
+| 5934 | 4 | 25 | 593 px |
+| 5946 | 19 | 19 | none |
+| 5958 | 22 | 22 | none |
+
+**The Sun's-height numbers do not change.** The largest move in any of the twelve objects is 0.2°, and every error bar is the same to within 0.1°. The median is still 17.1°. A wrong centre shifts the fitted camera pitch by the same amount (2° to 5° here), and the two cancel almost exactly.
+
+What does change:
+
+- The cross-mark counts in the Coverage table for 5874, 5886, 5910, and 5934 were wrong. The right counts are in the table above. The "Cross marks" section's conclusion that the finder often fails on these scans was the finder's fault, not the film's.
+- The light-width and grain numbers were not recomputed. They depend on the centre only weakly, but I have not checked.
+
+The pilot's verdict stands as written.

@@ -56,7 +56,7 @@ Reasons recorded with the marks, before measuring:
 ## Departures from the written protocol
 
 - **Cross-mark finder.** The protocol said to fall back on a nominal centre if fewer than four marks were found. On the first pass the finder returned zero marks for 5931 and nine for 5948, and the nine were not on cross marks: the picture sits at a different height on each scan, and the finder was starting from the wrong place. I gave it a rough centre read off each overview and it then found 18 to 24 marks per frame. This was fixed before any object was marked.
-- **This affects the pilot.** Four pilot frames (5850, 5886, 5910, 5934) reported only 4 to 10 marks and may have the same fault. Their frame centres need rechecking before the pilot's numbers are quoted again.
+- **This affects the pilot.** Four pilot frames (5850, 5886, 5910, 5934) reported only 4 to 10 marks and may have the same fault. Rechecked the same day (`pilot_recheck.py`, write-up at the end of `pilot/RESULTS.md`): the four centres were wrong by 470 to 1,255 px, but the pilot's Sun's-height numbers move by 0.2° at most, because a wrong centre shifts the fitted camera pitch by the same amount.
 - **A rough hand estimate.** While checking whether 5931's two pairs were too close to use, I worked out a rough height in my head (about 17°) before the script ran. I did not change any mark afterward. The 5931 marks are the ones first read off the crops.
 - **A tempting shortcut I stopped.** On 5948 I started to work out where the flag's shadow should end if the Sun were at 14.6°. That is circular, so I dropped the flag instead of marking it.
 
