@@ -11,3 +11,4 @@
 *.tif
 .DS_Store
 __pycache__/
+*.npy

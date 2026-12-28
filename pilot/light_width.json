@@ -1,0 +1,17 @@
+{
+ "blur1090_px": 6.25193803103056,
+ "5874": {
+  "name": "upper edge of the big rock's shadow",
+  "width_deg": 4.517627625199479,
+  "lo": 4.01548590521427,
+  "hi": 5.136442991269637,
+  "profile1090_px": 61.0
+ },
+ "5958": {
+  "name": "upper edge of the rock's shadow",
+  "width_deg": 2.602604586233617,
+  "lo": 2.3992306642496466,
+  "hi": 3.6957076450048754,
+  "profile1090_px": 16.0
+ }
+}

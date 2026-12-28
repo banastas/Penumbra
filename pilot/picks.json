@@ -1,0 +1,261 @@
+{
+ "_note": "Hand-marked points in scan pixels (x, y). top = highest point of the object, base = ground point under the top, tip = end of its shadow. Marked from crops at 1/2 to 1/5 scale, so good to roughly 10 scan pixels at best.",
+ "5850": {
+  "objects": [
+   {
+    "name": "probe under the footpad",
+    "top": [
+     6050,
+     7260
+    ],
+    "base": [
+     5900,
+     8440
+    ],
+    "tip": [
+     9525,
+     10675
+    ]
+   },
+   {
+    "name": "small rock right of the bag",
+    "top": [
+     6575,
+     10318
+    ],
+    "base": [
+     6590,
+     10375
+    ],
+    "tip": [
+     6860,
+     10530
+    ]
+   }
+  ]
+ },
+ "5862": {
+  "unusable": "looking up at the hatch: no ground, no skyline"
+ },
+ "5874": {
+  "unusable": "every shadow tip leaves the frame",
+  "centre_assumed": [
+   7112,
+   7371
+  ],
+  "edge": {
+   "name": "upper edge of the big rock's shadow",
+   "top": [
+    10350,
+    10866
+   ],
+   "base": [
+    10380,
+    11520
+   ],
+   "at": [
+    11250,
+    11166
+   ],
+   "along": [
+    500,
+    130
+   ]
+  }
+ },
+ "5886": {
+  "unusable": "pole and staff shadow tips leave the frame"
+ },
+ "5898": {
+  "unusable": "close-up of the plaque: no ground, no skyline"
+ },
+ "5910": {
+  "objects": [
+   {
+    "name": "rock A, left",
+    "top": [
+     8528,
+     6460
+    ],
+    "base": [
+     8560,
+     6680
+    ],
+    "tip": [
+     8020,
+     6708
+    ]
+   },
+   {
+    "name": "rock B, right",
+    "top": [
+     11720,
+     5900
+    ],
+    "base": [
+     11740,
+     6148
+    ],
+    "tip": [
+     11128,
+     6160
+    ]
+   },
+   {
+    "name": "rock C, lower right",
+    "top": [
+     11900,
+     7520
+    ],
+    "base": [
+     11920,
+     7620
+    ],
+    "tip": [
+     11560,
+     7600
+    ]
+   }
+  ]
+ },
+ "5934": {
+  "objects": [
+   {
+    "name": "rock A, near",
+    "top": [
+     7680,
+     11448
+    ],
+    "base": [
+     7680,
+     11580
+    ],
+    "tip": [
+     7080,
+     11660
+    ]
+   },
+   {
+    "name": "rock B, left",
+    "top": [
+     6620,
+     10588
+    ],
+    "base": [
+     6632,
+     10712
+    ],
+    "tip": [
+     6280,
+     10772
+    ]
+   },
+   {
+    "name": "rock C, middle",
+    "top": [
+     8780,
+     10608
+    ],
+    "base": [
+     8792,
+     10700
+    ],
+    "tip": [
+     8420,
+     10792
+    ]
+   },
+   {
+    "name": "rock D, upper right",
+    "top": [
+     10160,
+     9280
+    ],
+    "base": [
+     10180,
+     9432
+    ],
+    "tip": [
+     9660,
+     9472
+    ]
+   },
+   {
+    "name": "rock E, upper middle",
+    "top": [
+     8792,
+     9148
+    ],
+    "base": [
+     8800,
+     9240
+    ],
+    "tip": [
+     8520,
+     9280
+    ]
+   }
+  ]
+ },
+ "5922": {
+  "unusable": "close view up at the lander: no ground, no skyline"
+ },
+ "5946": {
+  "objects": [
+   {
+    "name": "reflector array behind Aldrin",
+    "top": [
+     6010,
+     6460
+    ],
+    "base": [
+     6025,
+     6825
+    ],
+    "tip": [
+     4575,
+     6885
+    ]
+   }
+  ],
+  "note": "Aldrin's own shadow leaves the frame"
+ },
+ "5958": {
+  "objects": [
+   {
+    "name": "rock by the crater",
+    "top": [
+     7540,
+     9250
+    ],
+    "base": [
+     7570,
+     9655
+    ],
+    "tip": [
+     6274,
+     9700
+    ]
+   }
+  ],
+  "edge": {
+   "name": "upper edge of the rock's shadow",
+   "top": [
+    7540,
+    9250
+   ],
+   "base": [
+    7570,
+    9655
+   ],
+   "at": [
+    6700,
+    9565
+   ],
+   "along": [
+    300,
+    -65
+   ]
+  }
+ }
+}

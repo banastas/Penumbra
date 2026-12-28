@@ -1,0 +1,213 @@
+{
+ "5850": {
+  "usable": true,
+  "objects": [
+   {
+    "name": "probe under the footpad",
+    "el": 12.225042833865615,
+    "range_camera_heights": 3.564152012510594,
+    "height_camera_heights": 0.35629450199902757,
+    "mc": {
+     "el": 12.225203910323334,
+     "lo": 11.71958904946043,
+     "hi": 12.70882145410961,
+     "bearing": 152.61303457295372,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "small rock right of the bag",
+    "el": 7.651905918748557,
+    "range_camera_heights": 2.203490880270873,
+    "height_camera_heights": 0.011575116557592247,
+    "mc": {
+     "el": 7.495996937073766,
+     "lo": 5.601869669539653,
+     "hi": 9.5742227100854,
+     "bearing": 139.76368514038262,
+     "ok_share": 1.0
+    }
+   }
+  ],
+  "pitch": 10.72404049451241,
+  "roll": 0.7686618954703683
+ },
+ "5862": {
+  "usable": false,
+  "why": "looking up at the hatch: no ground, no skyline"
+ },
+ "5874": {
+  "usable": false,
+  "why": "every shadow tip leaves the frame"
+ },
+ "5886": {
+  "usable": false,
+  "why": "pole and staff shadow tips leave the frame"
+ },
+ "5898": {
+  "usable": false,
+  "why": "close-up of the plaque: no ground, no skyline"
+ },
+ "5910": {
+  "usable": true,
+  "objects": [
+   {
+    "name": "rock A, left",
+    "el": 22.983206281263158,
+    "range_camera_heights": 6.025709987622595,
+    "height_camera_heights": 0.10905375986909849,
+    "mc": {
+     "el": 22.789782208757988,
+     "lo": 20.848088021112176,
+     "hi": 24.47307698263554,
+     "bearing": -100.52797585554141,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock B, right",
+    "el": 23.212786582618403,
+    "range_camera_heights": 8.242687323683427,
+    "height_camera_heights": 0.15545107087245114,
+    "mc": {
+     "el": 22.910140891345883,
+     "lo": 20.565366345787794,
+     "hi": 24.657892749029262,
+     "bearing": -89.21051574705831,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock C, lower right",
+    "el": 17.771776802887974,
+    "range_camera_heights": 4.243134334143097,
+    "height_camera_heights": 0.03338711848985665,
+    "mc": {
+     "el": 17.499819028297733,
+     "lo": 15.178680761354007,
+     "hi": 19.727883623424237,
+     "bearing": -69.71718572064958,
+     "ok_share": 1.0
+    }
+   }
+  ],
+  "pitch": 12.435688684042509,
+  "roll": -1.3539385452880883
+ },
+ "5922": {
+  "usable": false,
+  "why": "close view up at the lander: no ground, no skyline"
+ },
+ "5934": {
+  "usable": true,
+  "objects": [
+   {
+    "name": "rock A, near",
+    "el": 12.796497767433348,
+    "range_camera_heights": 1.9805736580692082,
+    "height_camera_heights": 0.02378436891988911,
+    "mc": {
+     "el": 12.782734230300022,
+     "lo": 11.488788833121397,
+     "hi": 14.064431489555918,
+     "bearing": -99.86973441470893,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock B, left",
+    "el": 20.12641132672937,
+    "range_camera_heights": 2.3733941200295736,
+    "height_camera_heights": 0.026280139444791017,
+    "mc": {
+     "el": 19.909168374366267,
+     "lo": 17.70590217532412,
+     "hi": 22.09476259959343,
+     "bearing": -107.26707810506763,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock C, middle",
+    "el": 12.912527274310506,
+    "range_camera_heights": 2.339143691101851,
+    "height_camera_heights": 0.019095225083205714,
+    "mc": {
+     "el": 12.88234040657723,
+     "lo": 10.828651645324717,
+     "hi": 15.02816440332717,
+     "bearing": -115.00091250073041,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock D, upper right",
+    "el": 16.90465125208639,
+    "range_camera_heights": 3.164963961003083,
+    "height_camera_heights": 0.04047510103566643,
+    "mc": {
+     "el": 16.809311545904325,
+     "lo": 15.214182989211348,
+     "hi": 18.463961491631927,
+     "bearing": -95.58281475541753,
+     "ok_share": 1.0
+    }
+   },
+   {
+    "name": "rock E, upper middle",
+    "el": 17.629351360421005,
+    "range_camera_heights": 3.3318658819163067,
+    "height_camera_heights": 0.02627380037059668,
+    "mc": {
+     "el": 17.459936200948974,
+     "lo": 14.515365402266397,
+     "hi": 20.504539631370395,
+     "bearing": -107.38066391282918,
+     "ok_share": 1.0
+    }
+   }
+  ],
+  "pitch": 8.104039766322522,
+  "roll": -2.792504367163422
+ },
+ "5946": {
+  "usable": true,
+  "objects": [
+   {
+    "name": "reflector array behind Aldrin",
+    "el": 14.417607066671147,
+    "range_camera_heights": 12.833936566863064,
+    "height_camera_heights": 0.37931834060611336,
+    "mc": {
+     "el": 13.945224007662707,
+     "lo": 13.171679912191534,
+     "hi": 14.614017667314794,
+     "bearing": -104.22554492002828,
+     "ok_share": 1.0
+    }
+   }
+  ],
+  "pitch": 5.775998470976317,
+  "roll": -1.2948509338895813
+ },
+ "5958": {
+  "usable": true,
+  "objects": [
+   {
+    "name": "rock by the crater",
+    "el": 18.671247034815032,
+    "range_camera_heights": 1.990719245507735,
+    "height_camera_heights": 0.0785985819414714,
+    "mc": {
+     "el": 18.642560873077255,
+     "lo": 18.05668437031107,
+     "hi": 19.260401998766007,
+     "bearing": -84.67974694831832,
+     "ok_share": 1.0
+    }
+   }
+  ],
+  "pitch": 16.46939250423037,
+  "roll": -4.47140627846138
+ }
+}
