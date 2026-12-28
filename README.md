@@ -16,6 +16,8 @@ Started Dec 27, 2026. Notes and the running log are in the vault at `Ideas/Moons
 | Terrain match | AS11-40-5954 to 5961 against the 2011 orbiter image | Inconclusive. 6 of 11 features matched; random spots on the map average 5.7. The test as built has no power. |
 | Same light on person and ground | AS11-40-5875 (Aldrin and the flag) | Nothing points to a composite, but only one of five measures was clean on a 2 MB file. |
 | Film grain | AS11-40-5875, original-film scan | Passed. Aldrin's grain matches the flag within 7% and the ground within 13%, across 13 brightness steps. No seam along his outline. |
+| Glints in the shadow | AS11-40-5868, original-film scan | Sunlight prediction held, narrowly. No spot at the scan's ceiling on the lander's shadowed face or on Aldrin. Three places beat the brightest sunlit ground, by 11% at most. Not checked whether direct sunlight reaches them. |
+| Direction of the fill | AS11-40-5868, original-film scan | A miss for both by the rule as written. Helmet top 28% darker than its lower half (bounce); backpack flag-patch face 19% brighter than its back face (counted for a lamp). The pair was badly chosen: Aldrin is bent forward. Predictions in `predictions/5868-original-film.md`. |
 
 What none of this can show: that the people in the photographs travelled there in the spacecraft. A scene staged and shot straight onto the film would pass the grain check. The light and terrain tests are the ones that speak to where the exposure was made.
 
@@ -32,6 +34,7 @@ Scripts sit at the top level and are run from here. The scan folders are ignored
 | `sheet.py`, `geom.py`, `sky*.py`, `stack.py`, `angles.py` | Pan frames: skyline fits, feature bearings, frame chaining |
 | `catalog.py`, `solve.py`, `final.py`, `mapcrop*.py` | Orbiter map: crater list, camera position, chance baseline |
 | `pplsheet.py`, `pgeom.py`, `shad.py`, `crosses.py`, `outline.py` | Flag frame: shadows, cross marks, outline sharpness |
+| `prev68.py`, `glint68.py`, `fill68.py` | Ladder frame, original-film scan: preview, glint count, fill direction |
 | `grain.py`, `grain2.py` | Film grain against brightness, and in bands along an outline |
 | `prep.sh` | Rebuilds the BMP working copies from the downloaded files |
 | `dl/`, `dl2/`, `pan/`, `ppl/` | 4400-pixel JPEGs from Wikimedia Commons (ignored) |
