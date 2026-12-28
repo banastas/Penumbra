@@ -40,11 +40,12 @@ def _dip(prof):
     sig = 1.4826 * np.median(np.abs(rest - np.median(rest))) + 1e-6
     return i, float((d[i] - np.median(rest)) / sig), float(d[i])
 
-def crosses(n, verbose=False):
+def crosses(n, verbose=False, start=None):
     """Find the 25 cross marks at full resolution. Each is a line 4 px wide with arms about 100 px each way
     (the centre one is longer). Returns centre (raw px), spacing, rotation, and the marks found."""
     a, _, _ = rawload(path(n)); ARM = 90
     P = np.array([[7132.0, 7348.0], [2003.0, 0.0], [0.0, 2003.0]])     # centre, step per column, step per row
+    if start is not None: P[0] = start                                 # rough centre read off a preview, when the frame sits elsewhere on the scan
     def node(i, j, r):
         x, y = P[0] + i * P[1] + j * P[2]; x, y = int(round(x)), int(round(y))
         if y - r - ARM < 0 or x - r - ARM < 0 or y + r + ARM >= a.shape[0] or x + r + ARM >= a.shape[1]: return None

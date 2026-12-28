@@ -1,0 +1,148 @@
+{
+ "5931": {
+  "crosses_found": 23,
+  "centre": [
+   7092.914018272525,
+   8868.042990863738
+  ],
+  "skyline": {
+   "roll": 0.3267593019775804,
+   "pitch": 9.995036532449948,
+   "rms": 17.69500973111342
+  },
+  "dropped": [
+   "collector staff: shadow runs behind the lander leg into the lander shadows, end not identifiable",
+   "TV camera stand: no shadow visible",
+   "lander: no point on it can be matched to a point in its shadow"
+  ],
+  "pairs": [
+   [
+    "close-up camera: middle of the hand grip",
+    [
+     8710,
+     7912
+    ],
+    [
+     6468,
+     8630
+    ],
+    true
+   ],
+   [
+    "close-up camera: top of the loop on the body",
+    [
+     8910,
+     8579
+    ],
+    [
+     7500,
+     8936
+    ],
+    false
+   ]
+  ],
+  "used": "all pairs",
+  "el": 17.339858920629585,
+  "az": 142.26714102891168,
+  "rms": 8.358416615292015e-15,
+  "lo": 15.914195321229457,
+  "hi": 18.763468466426687,
+  "median": 17.33535482226369,
+  "stable": true,
+  "angle_between_planes": 4.462277822072293
+ },
+ "5920": {
+  "crosses_found": 24,
+  "centre": [
+   7134.914220260506,
+   8323.396340749314
+  ],
+  "skyline": {
+   "roll": 5.739906614847697,
+   "pitch": 13.321576162588677,
+   "rms": 9.889102074249182
+  },
+  "dropped": [
+   "collector staff: shadow end hidden behind the lander leg, as expected",
+   "TV camera stand: no shadow visible"
+  ],
+  "pairs": [
+   [
+    "flag: top of the cloth",
+    [
+     5190,
+     3640
+    ],
+    [
+     2430,
+     5555
+    ],
+    false
+   ],
+   [
+    "flag: lower outer corner of the cloth",
+    [
+     5420,
+     4200
+    ],
+    [
+     2890,
+     5785
+    ],
+    false
+   ]
+  ],
+  "used": "all pairs",
+  "el": 21.700622463491893,
+  "az": 132.68517395835775,
+  "rms": 7.309223295391784e-15,
+  "lo": 19.653940978585503,
+  "hi": 23.918690466032043,
+  "median": 21.85191498663393,
+  "stable": true,
+  "angle_between_planes": 3.3659874939983125
+ },
+ "5948": {
+  "crosses_found": 19,
+  "centre": [
+   7058.6248942340135,
+   6658.232015552302
+  ],
+  "skyline": {
+   "roll": -0.7444661153085069,
+   "pitch": 3.5872842169282557,
+   "rms": 17.138503159307955
+  },
+  "dropped": [
+   "seismometer, antenna, and panels: shadows merge into one mass and with Aldrin's shadow; the ends leave the frame or are hidden",
+   "flag: shadow visible as a band but its end fades out, far ground out of focus",
+   "close-up camera: shadow blends into rock shadows, grip is against the dark lander",
+   "TV camera stand, collector staff: no shadow end visible"
+  ],
+  "pairs": [],
+  "used": "all pairs",
+  "answer": null,
+  "why": "fewer than two pairs"
+ },
+ "5950": {
+  "crosses_found": 18,
+  "centre": [
+   7149.0,
+   7905.090904548884
+  ],
+  "skyline": {
+   "roll": -3.3603545649649234,
+   "pitch": 5.714756815322612,
+   "rms": 19.113668792846326
+  },
+  "dropped": [
+   "near solar panel: shadow is a clear four-sided shape, but the panel is seen almost edge-on and I cannot say which panel corner casts which shadow corner",
+   "antenna: its shadow cannot be picked out",
+   "flag, TV camera stand, close-up camera: out of focus, no shadow end visible"
+  ],
+  "pairs": [],
+  "used": "all pairs",
+  "answer": null,
+  "why": "fewer than two pairs"
+ }
+}
