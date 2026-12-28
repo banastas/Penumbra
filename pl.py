@@ -147,6 +147,23 @@ def mc_sun(top, base, tip, geo, sky, N=2000, jit=15, tilt=2.0, seed=0):
     if len(o) < N / 2: return None
     lo, med, hi = np.percentile(o[:, 0], [16, 50, 84]); return {'el': float(med), 'lo': float(lo), 'hi': float(hi), 'bearing': float(np.median(o[:, 1])), 'ok_share': len(o) / N}
 
+def vecs(pts, geo, roll, pitch):
+    """Pixel -> unit vector in a level frame (x right, y up, z forward)."""
+    az, el = rays(pts, geo, roll, pitch); return np.stack([np.cos(el) * np.sin(az), np.sin(el), np.cos(el) * np.cos(az)], 1)
+
+def sun_lines(tops, tips, geo, roll, pitch):
+    """Light direction from tops and shadow tips of two or more objects, with no ground points.
+    Each top and tip, with the camera, span a plane; the light direction is the line the planes share.
+    Returns elevation (deg), azimuth from the view direction (deg), and the rms angle (deg) by which the planes miss that line."""
+    n = np.cross(vecs(tops, geo, roll, pitch), vecs(tips, geo, roll, pitch)); n /= np.linalg.norm(n, axis=1)[:, None]
+    d = np.linalg.svd(n)[2][-1]; d = d if d[1] > 0 else -d
+    return math.degrees(math.asin(d[1])), math.degrees(math.atan2(d[0], d[2])), float(np.degrees(np.sqrt(np.mean(np.arcsin(np.clip(n @ d, -1, 1)) ** 2))))
+
+def mc_lines(tops, tips, geo, sky, N=2000, jit=15, tilt=0.5, seed=0):
+    rng = np.random.default_rng(seed); T = np.asarray(tops, float); S = np.asarray(tips, float)
+    o = np.array([sun_lines(T + rng.uniform(-jit, jit, T.shape), S + rng.uniform(-jit, jit, S.shape), geo, sky['roll'] + rng.uniform(-tilt, tilt), sky['pitch'] + rng.uniform(-tilt, tilt))[:2] for _ in range(N)])
+    lo, med, hi = np.percentile(o[:, 0], [16, 50, 84]); return {'el': float(med), 'lo': float(lo), 'hi': float(hi), 'az': float(np.median(o[:, 1]))}
+
 def preview(n, out, x0=None, y0=None, x1=None, y1=None, step=12, grid=1000, gamma=0.4, marks=()):
     a, _, _ = rawload(path(n)); x0 = x0 or 0; y0 = y0 or 0; x1 = x1 or a.shape[1]; y1 = y1 or a.shape[0]
     s = a[y0:y1:step, x0:x1:step].astype(np.float64); p = (s / max(np.percentile(s, 99.9), 1)).clip(0, 1) ** gamma * 255
