@@ -59,3 +59,14 @@ A built set no more than about 150 m across would give slides of 20° or more ev
 - The frame that would cover 15° to 33° from the lander station (5910) has no skyline in the linked set. The far sector is covered only from 2° to 15°.
 - A match shows the same shape at the same bearing. It does not by itself show what the shape is made of.
 - The lunar mare is very flat. The skyline's bumps are a few hundredths of a degree to a few tenths, close to the size of the errors in linking frames.
+
+## Second attempt, added Dec 28 after the first failed its own control
+
+The first attempt found 4 "clear matches" in 79 windows, all at slides of 15° to 22°. By the rule above that reads as a near skyline. But the same rule finds 5 clear matches against the Little West skyline mirrored left to right, 2 against it turned upside down, and 6 when each pan is compared with itself at the wrong bearing. So the rule fires at chance and the first attempt says nothing. The skyline had been sampled only every 0.1° and smoothed, so it held broad curves and no detail.
+
+Written before the finer profiles are compared:
+
+- **Finer skyline.** The ground and sky boundary found in every pixel column of the 4,400 px files (0.0125° apart), to a fraction of a pixel. A 2° running median is removed, so only bumps narrower than about 2° remain.
+- **Windows** 6° wide, stepped by 2°, slides −30° to +30°.
+- **The bar is set by the controls.** The same comparison is run against the Little West skyline mirrored and upside down. A window counts as a match only if its lead over its best rival is larger than the largest lead any window gets in either control, and its correlation is higher than the highest in either control.
+- **Predictions 1 to 4 stand as written,** read with this bar. I expect at most a few windows to pass. If none pass, the test says nothing, and I will leave it there.
