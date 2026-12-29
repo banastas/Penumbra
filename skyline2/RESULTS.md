@@ -74,7 +74,7 @@ I have not resolved this. If the shadow is right, the height map check's Little 
 
 ## What would work instead
 
-The skyline has no usable detail, so distance has to come from things that can be recognized: individual boulders and crater rims on the ground between the camera and the skyline. Each can be sighted from both stations and then looked for on the orbiter's photographs of the site, which show boulders down to about a meter. That needs the orbiter image, which is not downloaded, and marks made by eye.
+The skyline has no usable detail, so distance has to come from things that can be recognized: individual boulders and crater rims on the ground between the camera and the skyline. Each can be sighted from both stations and then looked for on the orbiter's photographs of the site, which show boulders down to about a meter. The orbiter image is already in `lro/` (it was used in the first terrain-match test). It would need marks made by eye, and a check first that the test can tell real positions from chance.
 
 ## Departures
 

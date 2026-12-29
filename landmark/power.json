@@ -1,0 +1,42 @@
+{
+ "bright 6 0.15": {
+  "n": 6,
+  "sighting_deg": 0.15,
+  "true_median": 4.0,
+  "chance_median": 4.0,
+  "chance_95": 4.0,
+  "power": 0.04
+ },
+ "bright 10 0.15": {
+  "n": 10,
+  "sighting_deg": 0.15,
+  "true_median": 5.0,
+  "chance_median": 5.0,
+  "chance_95": 5.0,
+  "power": 0.045
+ },
+ "bright 15 0.15": {
+  "n": 15,
+  "sighting_deg": 0.15,
+  "true_median": 5.0,
+  "chance_median": 5.0,
+  "chance_95": 6.0,
+  "power": 0.045
+ },
+ "bright 10 0.30": {
+  "n": 10,
+  "sighting_deg": 0.3,
+  "true_median": 5.0,
+  "chance_median": 4.0,
+  "chance_95": 5.0,
+  "power": 0.03
+ },
+ "dark 10 0.15": {
+  "n": 10,
+  "sighting_deg": 0.15,
+  "true_median": 9.0,
+  "chance_median": 8.0,
+  "chance_95": 9.0,
+  "power": 0.04
+ }
+}
