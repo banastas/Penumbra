@@ -1,0 +1,57 @@
+{
+  "B1": {
+    "view": "side",
+    "boot_left_sole": [387.5, 628.5, false],
+    "boot_right_sole": [456.0, 627.0, true],
+    "helmet_top": [436.0, 358.5, true],
+    "backpack_top": [380.0, 356.5, true],
+    "chest_unit_top": [445.0, 427.0, false],
+    "chest_unit_bottom": [446.0, 447.0, false],
+    "chest_unit_front": [456.5, 436.0, false],
+    "note": "Three-quarter view, between side and front (body faces right, turned partly toward camera); labelled side. Left boot is dark and merges with the shadow under it, sole line estimated. Backpack top is nearly flat from x 373 to 420; left end is about 1 px higher. Chest box is small, partly shaded and its right edge runs into the upper arm; top, bottom and front are estimates. Hoses/connectors hang below the box and blur its bottom edge."
+  },
+  "B2": {
+    "view": "side",
+    "boot_left_sole": [675.0, 759.0, true],
+    "boot_right_sole": [720.0, 750.0, false],
+    "helmet_top": [652.5, 457.0, true],
+    "backpack_top": [714.0, 449.0, true],
+    "chest_unit_top": [642.5, 522.0, true],
+    "chest_unit_bottom": [641.5, 550.0, false],
+    "chest_unit_front": [633.5, 542.5, true],
+    "note": "Figure faces left. Right (rear) leg and boot are in full shadow and merge with the ground shadow; that sole is a guess. Backpack top taken at the top of the upper unit/flap on the pack, not the antenna. Chest box bottom blends into connectors and the forearm below it."
+  },
+  "B3": {
+    "view": "front",
+    "boot_left_sole": [609.0, 830.5, false],
+    "boot_right_sole": [655.0, 830.5, false],
+    "helmet_top": [641.5, 593.0, true],
+    "backpack_top": [650.0, 576.5, false],
+    "chest_unit_top": [645.0, 659.5, false],
+    "chest_unit_bottom": [645.0, 680.5, true],
+    "chest_unit_front": null,
+    "note": "Both boots sit in/next to dark shadow, sole lines estimated to about 2 px. Backpack is visible above the helmet but the lander structure is directly behind it; a light object continues upward above y 576 at x 639-660 and I took it as lander/antenna hardware, not the pack. Chest box top edge is in the shadow under the helmet ring."
+  },
+  "B4": {
+    "view": "front",
+    "boot_left_sole": [554.0, 708.0, false],
+    "boot_right_sole": [675.0, 707.5, false],
+    "helmet_top": [560.0, 250.5, true],
+    "backpack_top": [603.5, 245.5, true],
+    "chest_unit_top": [569.0, 390.0, true],
+    "chest_unit_bottom": [569.0, 430.0, false],
+    "chest_unit_front": null,
+    "note": "Backpack shows as a dim band just above the helmet (top about y 247 across x 530-605) with its right corner highest; helmet top taken at the bright rim below that band. Both boots are surrounded by dark shadow; sole contact estimated. The glove of the arm on the picture-right covers the lower right of the chest box, and connectors hang below it; bottom edge taken from the visible left part."
+  },
+  "B5": {
+    "view": "side",
+    "boot_left_sole": [663.5, 740.5, true],
+    "boot_right_sole": [705.0, 736.0, false],
+    "helmet_top": [645.0, 441.0, true],
+    "backpack_top": [702.5, 435.0, true],
+    "chest_unit_top": [633.0, 509.5, true],
+    "chest_unit_bottom": [633.5, 535.0, false],
+    "chest_unit_front": [625.0, 522.5, true],
+    "note": "Figure faces left. Right (rear) leg and boot are in full shadow and merge with the ground shadow; that sole is a guess. Backpack top taken at the top of the upper unit/flap, not the thin antenna above it. Chest box narrows and blends into straps/arm at the bottom; bottom edge estimated."
+  }
+}

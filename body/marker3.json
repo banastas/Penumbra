@@ -1,0 +1,57 @@
+{
+  "B1": {
+    "view": "side",
+    "boot_left_sole": [385.0, 639.0, false],
+    "boot_right_sole": [451.0, 627.0, true],
+    "helmet_top": [436.0, 358.5, true],
+    "backpack_top": [377.0, 356.0, true],
+    "chest_unit_top": [441.0, 428.5, false],
+    "chest_unit_bottom": [441.0, 450.0, false],
+    "chest_unit_front": [450.5, 437.5, false],
+    "note": "Three-quarter view (body turned to picture-right, partly toward camera), called side. Chest box is in shadow, brownish, edges soft; a bright strip just above it (y 424-429) may be collar or the lit top of the box, so top could be up to 4 px higher. Left boot is dark and merges with shadow below and to the left of it; sole could be anywhere from y 630 to 641. Backpack top taken at upper-left corner of the pack, antenna ignored."
+  },
+  "B2": {
+    "view": "side",
+    "boot_left_sole": [685.0, 758.5, true],
+    "boot_right_sole": [728.0, 752.0, false],
+    "helmet_top": [652.0, 457.0, true],
+    "backpack_top": [714.0, 449.0, true],
+    "chest_unit_top": [643.0, 522.5, true],
+    "chest_unit_bottom": [642.5, 550.0, false],
+    "chest_unit_front": [634.0, 537.0, true],
+    "note": "Facing picture-left. Backpack top is the tip of a flap/cover on the upper unit; the flat top edge of the bright box face is lower, about y 452-458. Chest box bottom: the front edge steps back at y 550 but white hardware continues below to about y 580, so the bottom edge is a judgment. Near boot seen side-on from about x 669 to 722, lowest sole about y 757-759 with shadow directly beneath. Far (right) boot is in shadow behind the near leg; its mark is an estimate from where the ground shadow starts."
+  },
+  "B3": {
+    "view": "front",
+    "boot_left_sole": [610.0, 830.0, false],
+    "boot_right_sole": [648.0, 830.0, true],
+    "helmet_top": [641.0, 593.0, true],
+    "backpack_top": [648.5, 576.5, true],
+    "chest_unit_top": [645.0, 658.0, true],
+    "chest_unit_bottom": [645.0, 680.0, false],
+    "chest_unit_front": null,
+    "note": "Lander hardware sits directly behind and above the backpack; the pack top edge was taken at the dark line under the white lander part, could be off by 2 px. Chest box bottom edge is soft where connectors begin. Both boots are grey with dust and low contrast against the ground; a dark shadow band lies just below them from y 830. Left boot especially hard to separate from ground."
+  },
+  "B4": {
+    "view": "front",
+    "boot_left_sole": [527.0, 708.0, false],
+    "boot_right_sole": [655.0, 711.5, false],
+    "helmet_top": [555.0, 250.0, true],
+    "backpack_top": [603.5, 245.5, true],
+    "chest_unit_top": [568.0, 387.5, true],
+    "chest_unit_bottom": [568.0, 431.5, true],
+    "chest_unit_front": null,
+    "note": "Backpack is mostly behind the helmet; a thin strip of its top shows above the helmet (about y 247) and both upper corners show beside it; mark is the right-hand corner, the highest. Helmet top taken at the boundary between the helmet highlight and that strip, plus or minus 2 px. Both boots are dark and run into the figure's own shadow, which falls toward the lower left; sole marks are estimates within about 4 px. Chest box bottom has dark connectors and the hand just below it."
+  },
+  "B5": {
+    "view": "side",
+    "boot_left_sole": [675.0, 741.5, true],
+    "boot_right_sole": [710.0, 731.0, false],
+    "helmet_top": [645.5, 442.0, true],
+    "backpack_top": [702.5, 435.5, true],
+    "chest_unit_top": [633.0, 509.5, true],
+    "chest_unit_bottom": [634.0, 533.0, false],
+    "chest_unit_front": [625.0, 522.5, true],
+    "note": "Facing picture-left. Backpack top is the tip of a raised flap/cover on the upper unit; the flat top edge of the bright box face is lower, about y 440-442. Chest box bottom is where the front edge steps back; white hardware continues below it. Near boot toe is clear, sole about y 740-742 with shadow under the heel. Far (right) boot is hidden in shadow behind the near leg; mark is an estimate."
+  }
+}

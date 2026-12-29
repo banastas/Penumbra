@@ -1,0 +1,399 @@
+{
+ "frames": {
+  "5873": {
+   "view": [
+    "front",
+    "front",
+    "front"
+   ],
+   "height_px": [
+    237.5,
+    237.5,
+    237.0
+   ],
+   "top": [
+    0.7178947368421053,
+    0.72,
+    0.7257383966244726
+   ],
+   "bottom": [
+    0.631578947368421,
+    0.631578947368421,
+    0.6329113924050633
+   ],
+   "backpack": [
+    1.0736842105263158,
+    1.0694736842105264,
+    1.0696202531645569
+   ],
+   "front": [],
+   "notes": [
+    "Front view, figure mostly in shadow with the lander behind. Both boots sit on dark ground next to their own shadow; sole lines taken where the shadow band begins, about +/-3 px. Chest box is in shadow and low contrast: top taken just under the dark band below the neck ring, bottom where the dark/blue connectors start; left/right extent unclear, so the mid x is uncertain by several px. Backpack top is the flat top edge seen above the helmet (mid of edge).",
+    "Both boots sit in/next to dark shadow, sole lines estimated to about 2 px. Backpack is visible above the helmet but the lander structure is directly behind it; a light object continues upward above y 576 at x 639-660 and I took it as lander/antenna hardware, not the pack. Chest box top edge is in the shadow under the helmet ring.",
+    "Lander hardware sits directly behind and above the backpack; the pack top edge was taken at the dark line under the white lander part, could be off by 2 px. Chest box bottom edge is soft where connectors begin. Both boots are grey with dust and low contrast against the ground; a dark shadow band lies just below them from y 830. Left boot especially hard to separate from ground."
+   ],
+   "confident_top": [
+    false,
+    false,
+    true
+   ],
+   "top_med": 0.72,
+   "top_spread": 0.00784365978236734,
+   "bottom_med": 0.631578947368421
+  },
+  "5874": {
+   "view": [
+    "side",
+    "side",
+    "side"
+   ],
+   "height_px": [
+    299.0,
+    297.25,
+    294.25
+   ],
+   "top": [
+    0.774247491638796,
+    0.7695542472666106,
+    0.7706032285471538
+   ],
+   "bottom": [
+    0.6889632107023411,
+    0.6837678721614803,
+    0.6907391673746814
+   ],
+   "backpack": [
+    1.0217391304347827,
+    1.0201850294365014,
+    1.022090059473237
+   ],
+   "front": [
+    0.06688963210702341,
+    0.0672834314550042,
+    0.06966864910790145
+   ],
+   "notes": [
+    "Side view facing picture left, figure leaning forward. Left (front) boot sunlit; right (rear) boot in deep shadow, estimated. Backpack top is the ragged highest corner of the pack (may be the small unit on top of the main box); thin antenna ignored. Chest box bottom tapers into hoses, so the bottom is an estimate.",
+    "Figure faces left. Right (rear) leg and boot are in full shadow and merge with the ground shadow; that sole is a guess. Backpack top taken at the top of the upper unit/flap, not the thin antenna above it. Chest box narrows and blends into straps/arm at the bottom; bottom edge estimated.",
+    "Facing picture-left. Backpack top is the tip of a raised flap/cover on the upper unit; the flat top edge of the bright box face is lower, about y 440-442. Chest box bottom is where the front edge steps back; white hardware continues below it. Near boot toe is clear, sole about y 740-742 with shadow under the heel. Far (right) boot is hidden in shadow behind the near leg; mark is an estimate."
+   ],
+   "confident_top": [
+    true,
+    true,
+    true
+   ],
+   "top_med": 0.7706032285471538,
+   "top_spread": 0.0046932443721854344,
+   "bottom_med": 0.6889632107023411
+  },
+  "5875": {
+   "view": [
+    "side",
+    "side",
+    "side"
+   ],
+   "height_px": [
+    301.5,
+    297.5,
+    298.25
+   ],
+   "top": [
+    0.7810945273631841,
+    0.7815126050420168,
+    0.7803855825649623
+   ],
+   "bottom": [
+    0.693200663349917,
+    0.6873949579831933,
+    0.6881810561609388
+   ],
+   "backpack": [
+    1.0248756218905473,
+    1.026890756302521,
+    1.0268231349538977
+   ],
+   "front": [
+    0.06135986733001658,
+    0.06386554621848739,
+    0.06035205364626991
+   ],
+   "notes": [
+    "Side view facing picture left. Left (front) boot is sunlit; right (rear) boot is in deep shadow and its outline against the cast shadow is a guess. Backpack top is the ragged upper corner of the pack (may be the small unit sitting on top of the main box). Chest box bottom merges with hoses/connectors below it, so the bottom is an estimate.",
+    "Figure faces left. Right (rear) leg and boot are in full shadow and merge with the ground shadow; that sole is a guess. Backpack top taken at the top of the upper unit/flap on the pack, not the antenna. Chest box bottom blends into connectors and the forearm below it.",
+    "Facing picture-left. Backpack top is the tip of a flap/cover on the upper unit; the flat top edge of the bright box face is lower, about y 452-458. Chest box bottom: the front edge steps back at y 550 but white hardware continues below to about y 580, so the bottom edge is a judgment. Near boot seen side-on from about x 669 to 722, lowest sole about y 757-759 with shadow directly beneath. Far (right) boot is in shadow behind the near leg; its mark is an estimate from where the ground shadow starts."
+   ],
+   "confident_top": [
+    true,
+    true,
+    true
+   ],
+   "top_med": 0.7810945273631841,
+   "top_spread": 0.00112702247705454,
+   "bottom_med": 0.6881810561609388
+  },
+  "5902": {
+   "view": [
+    "front",
+    "side",
+    "side"
+   ],
+   "height_px": [
+    272.0,
+    269.25,
+    274.5
+   ],
+   "top": [
+    0.7444852941176471,
+    0.7455896007428041,
+    0.7449908925318761
+   ],
+   "bottom": [
+    0.6654411764705882,
+    0.6713091922005571,
+    0.6666666666666666
+   ],
+   "backpack": [
+    1.0073529411764706,
+    1.0074280408542247,
+    1.0091074681238617
+   ],
+   "front": [
+    0.07613741875580315,
+    0.052823315118397086
+   ],
+   "notes": [
+    "Three-quarter front view, body turned toward picture right, torso and left leg in shadow. Left boot is dark and merges with its own shadow, so its sole line is an estimate. Chest box read from a brightened crop: top edge taken just under the bright collar band, bottom edge where the dark strap/hose arch begins; both soft. Backpack top is the raised corner at upper left of the pack (thin antenna ignored).",
+    "Three-quarter view, between side and front (body faces right, turned partly toward camera); labelled side. Left boot is dark and merges with the shadow under it, sole line estimated. Backpack top is nearly flat from x 373 to 420; left end is about 1 px higher. Chest box is small, partly shaded and its right edge runs into the upper arm; top, bottom and front are estimates. Hoses/connectors hang below the box and blur its bottom edge.",
+    "Three-quarter view (body turned to picture-right, partly toward camera), called side. Chest box is in shadow, brownish, edges soft; a bright strip just above it (y 424-429) may be collar or the lit top of the box, so top could be up to 4 px higher. Left boot is dark and merges with shadow below and to the left of it; sole could be anywhere from y 630 to 641. Backpack top taken at upper-left corner of the pack, antenna ignored."
+   ],
+   "confident_top": [
+    false,
+    false,
+    false
+   ],
+   "top_med": 0.7449908925318761,
+   "top_spread": 0.0011043066251570366,
+   "bottom_med": 0.6666666666666666
+  },
+  "5903": {
+   "view": [
+    "front",
+    "front",
+    "front"
+   ],
+   "height_px": [
+    455.0,
+    457.25,
+    459.75
+   ],
+   "top": [
+    0.6923076923076923,
+    0.6949152542372882,
+    0.7009244154431756
+   ],
+   "bottom": [
+    0.6021978021978022,
+    0.6074357572443958,
+    0.6052202283849919
+   ],
+   "backpack": [
+    1.0087912087912088,
+    1.0109349371241116,
+    1.0097879282218598
+   ],
+   "front": [],
+   "notes": [
+    "Front view, large figure. Backpack is only just visible above the helmet as a thin flat edge (about y 247) with a raised corner at upper right, which is the point marked; helmet top is the peak of the bright arc just below that edge. Chest box bottom is partly covered on the right by the raised arm/glove and by hardware below it; bottom is an estimate from the visible left part. Both boots are in shadow on dark, churned ground and merge with shadows; sole points are estimates (+/-5 px).",
+    "Backpack shows as a dim band just above the helmet (top about y 247 across x 530-605) with its right corner highest; helmet top taken at the bright rim below that band. Both boots are surrounded by dark shadow; sole contact estimated. The glove of the arm on the picture-right covers the lower right of the chest box, and connectors hang below it; bottom edge taken from the visible left part.",
+    "Backpack is mostly behind the helmet; a thin strip of its top shows above the helmet (about y 247) and both upper corners show beside it; mark is the right-hand corner, the highest. Helmet top taken at the boundary between the helmet highlight and that strip, plus or minus 2 px. Both boots are dark and run into the figure's own shadow, which falls toward the lower left; sole marks are estimates within about 4 px. Chest box bottom has dark connectors and the hand just below it."
+   ],
+   "confident_top": [
+    true,
+    true,
+    true
+   ],
+   "top_med": 0.6949152542372882,
+   "top_spread": 0.00861672313548334,
+   "bottom_med": 0.6052202283849919
+  }
+ },
+ "top": 0.7449908925318761,
+ "bottom": 0.6666666666666666,
+ "middle": 0.7058287795992714,
+ "top_range_over_frames": [
+  0.6949152542372882,
+  0.7810945273631841
+ ],
+ "bottom_range_over_frames": [
+  0.6052202283849919,
+  0.6889632107023411
+ ],
+ "assumed": 0.7368421052631579,
+ "readings": {
+  "as assumed (1.40 m)": {
+   "camera_m": 1.4,
+   "level": [
+    15.631499176288031,
+    14.587131343424268,
+    15.879661592856305,
+    15.706736584935296,
+    15.788255612266909,
+    16.891194799805874,
+    16.610740146649007
+   ],
+   "sloped": [
+    16.141413452143297,
+    15.106692919736677,
+    16.387244676238275,
+    16.215945640824543,
+    16.296699047743935,
+    17.522192178869005,
+    17.111371745826297
+   ],
+   "raw": [
+    16.922284130481728,
+    15.888548194806102,
+    17.16788376921057,
+    16.996746008581724,
+    17.077423331640162,
+    18.284208781425008,
+    17.891334159103636
+   ],
+   "level_median": 15.788255612266909,
+   "sloped_median": 16.296699047743935,
+   "raw_median": 17.077423331640162
+  },
+  "unit bottom": {
+   "camera_m": 1.2666666666666666,
+   "level": [
+    17.134233856242872,
+    16.003282801927682,
+    17.402577546447873,
+    17.215605963007903,
+    17.303756008514533,
+    18.49476148153707,
+    18.192208286450423
+   ],
+   "sloped": [
+    17.847731415818814,
+    16.730779939230764,
+    18.112690177424,
+    17.928079597079567,
+    18.015117954840314,
+    19.376527949821146,
+    18.892224392780648
+   ],
+   "raw": [
+    18.52828794485363,
+    17.41218398459028,
+    18.793051688874797,
+    18.608576740596803,
+    18.695551010358194,
+    19.99446364021756,
+    19.57202581003338
+   ],
+   "level_median": 17.303756008514533,
+   "sloped_median": 18.015117954840314,
+   "raw_median": 18.695551010358194
+  },
+  "unit middle": {
+   "camera_m": 1.3410746812386156,
+   "level": [
+    16.262715625011886,
+    15.181576912950533,
+    16.519460855780295,
+    16.340561534031735,
+    16.424900589976716,
+    17.565342947826586,
+    17.275468491896127
+   ],
+   "sloped": [
+    16.85872033990188,
+    15.788944070417525,
+    17.112718662435455,
+    16.93573531386061,
+    17.01917222233285,
+    18.302606689704454,
+    17.86053293731907
+   ],
+   "raw": [
+    17.59747152758061,
+    16.528653682071344,
+    17.85124591953896,
+    17.674418453483774,
+    17.757781786722774,
+    19.0039277788483,
+    18.598409269236278
+   ],
+   "level_median": 16.424900589976716,
+   "sloped_median": 17.01917222233285,
+   "raw_median": 17.757781786722774
+  },
+  "unit top": {
+   "camera_m": 1.4154826958105646,
+   "level": [
+    15.473496224020511,
+    14.43842147585488,
+    15.719486831398303,
+    15.548073684857766,
+    15.628879138918414,
+    16.722317376103184,
+    16.444251136694525
+   ],
+   "sloped": [
+    15.961736893169917,
+    14.935905154242825,
+    16.205494388365203,
+    16.03563879042148,
+    16.115710834659687,
+    17.326512934899306,
+    16.923600421220904
+   ],
+   "raw": [
+    16.75314311613181,
+    15.72829592627803,
+    16.9966687346366,
+    16.8269746267964,
+    16.90697049272724,
+    18.10375585565818,
+    17.71409655020137
+   ],
+   "level_median": 15.628879138918414,
+   "sloped_median": 16.115710834659687,
+   "raw_median": 16.90697049272724
+  },
+  "5 cm above top": {
+   "camera_m": 1.4654826958105647,
+   "level": [
+    14.983879479598937,
+    13.977823096853484,
+    15.2230817568987,
+    15.056394448181795,
+    15.134969545455384,
+    16.19868334128804,
+    15.92809450386304
+   ],
+   "sloped": [
+    15.40465674401376,
+    14.406652964849009,
+    15.641914895559715,
+    15.476583521063446,
+    15.554520113786968,
+    16.719331969433334,
+    16.341133777075783
+   ],
+   "raw": [
+    16.22868364206863,
+    15.231648542400961,
+    16.465712895849492,
+    16.300540968003638,
+    16.378402364259422,
+    17.543830014350547,
+    17.164260548700653
+   ],
+   "level_median": 15.134969545455384,
+   "sloped_median": 15.554520113786968,
+   "raw_median": 16.378402364259422
+  }
+ }
+}

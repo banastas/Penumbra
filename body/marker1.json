@@ -1,0 +1,57 @@
+{
+  "B1": {
+    "view": "front",
+    "boot_left_sole": [382.5, 634.0, false],
+    "boot_right_sole": [451.0, 627.0, true],
+    "helmet_top": [437.5, 358.5, true],
+    "backpack_top": [376.5, 356.5, true],
+    "chest_unit_top": [443.5, 428.0, false],
+    "chest_unit_bottom": [442.5, 449.5, false],
+    "chest_unit_front": null,
+    "note": "Three-quarter front view, body turned toward picture right, torso and left leg in shadow. Left boot is dark and merges with its own shadow, so its sole line is an estimate. Chest box read from a brightened crop: top edge taken just under the bright collar band, bottom edge where the dark strap/hose arch begins; both soft. Backpack top is the raised corner at upper left of the pack (thin antenna ignored)."
+  },
+  "B2": {
+    "view": "side",
+    "boot_left_sole": [675.0, 758.0, true],
+    "boot_right_sole": [706.0, 759.0, false],
+    "helmet_top": [652.0, 457.0, true],
+    "backpack_top": [713.5, 449.5, true],
+    "chest_unit_top": [642.5, 523.0, true],
+    "chest_unit_bottom": [640.5, 549.5, false],
+    "chest_unit_front": [633.5, 537.5, true],
+    "note": "Side view facing picture left. Left (front) boot is sunlit; right (rear) boot is in deep shadow and its outline against the cast shadow is a guess. Backpack top is the ragged upper corner of the pack (may be the small unit sitting on top of the main box). Chest box bottom merges with hoses/connectors below it, so the bottom is an estimate."
+  },
+  "B3": {
+    "view": "front",
+    "boot_left_sole": [611.0, 830.0, false],
+    "boot_right_sole": [651.5, 831.0, false],
+    "helmet_top": [642.5, 593.0, true],
+    "backpack_top": [645.0, 575.5, true],
+    "chest_unit_top": [650.0, 660.0, false],
+    "chest_unit_bottom": [650.0, 680.5, false],
+    "chest_unit_front": null,
+    "note": "Front view, figure mostly in shadow with the lander behind. Both boots sit on dark ground next to their own shadow; sole lines taken where the shadow band begins, about +/-3 px. Chest box is in shadow and low contrast: top taken just under the dark band below the neck ring, bottom where the dark/blue connectors start; left/right extent unclear, so the mid x is uncertain by several px. Backpack top is the flat top edge seen above the helmet (mid of edge)."
+  },
+  "B4": {
+    "view": "front",
+    "boot_left_sole": [533.0, 700.0, false],
+    "boot_right_sole": [672.5, 709.0, false],
+    "helmet_top": [557.5, 249.5, true],
+    "backpack_top": [603.5, 245.5, true],
+    "chest_unit_top": [568.0, 389.5, true],
+    "chest_unit_bottom": [568.0, 430.5, false],
+    "chest_unit_front": null,
+    "note": "Front view, large figure. Backpack is only just visible above the helmet as a thin flat edge (about y 247) with a raised corner at upper right, which is the point marked; helmet top is the peak of the bright arc just below that edge. Chest box bottom is partly covered on the right by the raised arm/glove and by hardware below it; bottom is an estimate from the visible left part. Both boots are in shadow on dark, churned ground and merge with shadows; sole points are estimates (+/-5 px)."
+  },
+  "B5": {
+    "view": "side",
+    "boot_left_sole": [661.5, 740.0, true],
+    "boot_right_sole": [693.5, 741.0, false],
+    "helmet_top": [645.0, 441.5, true],
+    "backpack_top": [702.5, 435.0, true],
+    "chest_unit_top": [631.5, 509.0, true],
+    "chest_unit_bottom": [632.0, 534.5, false],
+    "chest_unit_front": [625.0, 522.5, true],
+    "note": "Side view facing picture left, figure leaning forward. Left (front) boot sunlit; right (rear) boot in deep shadow, estimated. Backpack top is the ragged highest corner of the pack (may be the small unit on top of the main box); thin antenna ignored. Chest box bottom tapers into hoses, so the bottom is an estimate."
+  }
+}
