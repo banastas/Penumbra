@@ -37,6 +37,7 @@ def inputs():
         pr2.append({'fa': fa, 'fb': fb, 'a': p['a'], 'b': p['b']})
     return (cen1, pr1, [5956, 5957, 5958, 5959, 5960, 5961], 'work/panbmp/%d.bmp'), (cen2, pr2, [5907, 5908, 5909, 5910, 5911, 5906, 5905, 5912, 5913, 5914], 'work/pan2bmp/%d.bmp')
 
+KEEP = {}                                                          # the last run's directions, frame tags, rotations and fit, for other scripts
 def link(PA, ca, PB, cb):
     """Rotation taking frame-a directions to frame-b directions, trimmed twice at 2.5 x the median misfit. Returns R, rms (deg), matches kept."""
     A = ps.dirs(PA, F, ca); B = ps.dirs(PB, F, cb); keep = np.ones(len(A), bool)
@@ -95,6 +96,7 @@ def run(name, frames, centre, bmp, pairs, sk=None):
         e = np.degrees(np.arcsin(np.clip(S[tag == n] @ fit['plane_up'], -1, 1)))
         per[n] = {'yaw': yaw[n], 'own_roll': ro, 'own_pitch': po, 'cone_roll': res['up'][0], 'cone_level_pitch': res['up'][1], 'plane_roll': res['plane_up'][0], 'plane_pitch': res['plane_up'][1], 'skyline_above_plane_mean': float(e.mean()), 'skyline_above_plane_min': float(e.min()), 'skyline_above_plane_max': float(e.max())}
         print('%d yaw %+6.1f | own fit roll %+.2f pitch %.2f | pan plane roll %+.2f pitch %.2f (difference %+.2f, %+.2f) | cone level pitch %.2f | skyline above pan plane: mean %+.2f, %+.2f to %+.2f deg' % (n, yaw[n], ro, po, *res['plane_up'], res['plane_up'][0] - ro, res['plane_up'][1] - po, res['up'][1], e.mean(), e.min(), e.max()), flush=True)
+    KEEP.update({'S': S, 'tag': tag, 'R': R, 'fit': fit, 'centre': centre})
     return {'frames': use, 'yaw_span': span, 'raise': fit['eps'], 'raise_lo': float(lo), 'raise_hi': float(hi), 'rms_cone': fit['rms_cone'], 'rms_plane': fit['rms_plane'], 'leave_one_out': drop, 'links': links, 'per_frame': per}
 
 if __name__ == '__main__':
