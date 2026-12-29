@@ -18,12 +18,12 @@ This repository tests that with measurements. Each test writes down what each an
 
 ## Why this exists
 
-Bill Anastas doubted the photographs: the lighting, how staged some frames look, and how a crew got through the Van Allen belts. He asked Claude, Anthropic's AI model, to help test it. Claude disagreed with the premise and said so, and the two agreed to measure with predictions written first.
+I doubted the photographs: the lighting, how staged some frames look, and how a crew got through the Van Allen belts. I asked Claude, Anthropic's AI model, to help test it. Claude disagreed with the premise and said so, and we agreed to measure with predictions written first.
 
 ## How it was done
 
 - **Predictions first.** Every file in `predictions/` was committed before its measurement. The Git history shows the order.
-- **Who did what.** Bill asked the questions and chose what to test next. Claude wrote the code, the predictions, and the write-ups, and ran the measurements.
+- **Who did what.** I asked the questions and chose what to test next. Claude wrote the code, the predictions, and the write-ups, and ran the measurements.
 - **Blind markers.** Where points had to be marked by eye, fresh instances of the model marked them without seeing earlier marks or the expected answer. They are not people.
 - **Drawn scenes.** Methods were first run on computer-drawn scenes with hidden answers, to learn how wrong they can be.
 - **Controls.** Later tests set their pass mark from mirrored, upside-down, or made-up data. An early test without a control produced four "matches" that were chance.
