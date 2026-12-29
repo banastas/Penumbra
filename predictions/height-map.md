@@ -10,7 +10,7 @@ File: `NAC_DTM_APOLLO11.TIF` (112.67 MB) with its label `NAC_DTM_APOLLO11.LBL`, 
 
 ## What is already fixed
 
-The photograph side of every comparison is in the repo as of `0b610cf`: the raises (`horizon/pans.json`) and the matches and skylines they came from. Nothing on that side will be changed.
+The photograph side of every comparison is in the repo as of `0b610cf`: the raises (`results/horizon/pans.json`) and the matches and skylines they came from. Nothing on that side will be changed.
 
 ## What will be done
 

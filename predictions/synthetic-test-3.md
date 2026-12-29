@@ -8,7 +8,7 @@ On the real frames the shadow-lines method had only one object per frame to work
 
 ## Setup
 
-- Six scenes, `raw9011` to `raw9016`, drawn by `synth3.py` at 1/4 scale with the same camera model as before. Truth goes to `synth3/truth.json` and is not opened until the marks are measured and saved.
+- Six scenes, `raw9011` to `raw9016`, drawn by `synth3.py` at 1/4 scale with the same camera model as before. Truth goes to `results/synth3/truth.json` and is not opened until the marks are measured and saved.
 - Each scene has **one** object: a thin staff 1.0 to 1.4 m tall, leaning up to 6°, with two short straight arms. One arm is at the top, the other at 40% to 65% of the height, pointing in a different direction. Each arm is 0.25 to 0.40 m long.
 - The two matched points are the free ends of the two arms and the ends of their shadows.
 - Object 5 to 14 m from the camera. Rolling ground as in test 2. Sunlight only, height 10° to 22°, coming from the side (60° to 120° off the view direction), all hidden.

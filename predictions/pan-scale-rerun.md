@@ -4,7 +4,7 @@ Written and pushed before the frames are downloaded or anything in them is match
 
 ## Why
 
-The first scale check (`panscale/RESULTS.md`) did not clear the focal length. Its pre-registered fit had no grip, because the camera moved between frames. One pair looked sharp after the fact and said 1.01 × 61.1 mm, but I chose that pair and added a camera-movement term after seeing the data. This rerun fixes both choices in advance and uses frames I have not matched.
+The first scale check (`results/panscale/RESULTS.md`) did not clear the focal length. Its pre-registered fit had no grip, because the camera moved between frames. One pair looked sharp after the fact and said 1.01 × 61.1 mm, but I chose that pair and added a camera-movement term after seeing the data. This rerun fixes both choices in advance and uses frames I have not matched.
 
 ## Frames
 

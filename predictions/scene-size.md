@@ -16,7 +16,7 @@ The fit for each pair of frames cannot see a slide that is the same for every fe
 
 ## What is already fixed
 
-The matched features are in the repo from the scale checks and the horizon audit (`panscale/matches.json`, `panscale2/matches.json`, `horizon/extra_matches.json`). All of them lie 9 to 94 px below the skyline, which on flat ground with a camera 1.4 m up is roughly 70 m to 700 m away. I will not add or remove matches.
+The matched features are in the repo from the scale checks and the horizon audit (`results/panscale/matches.json`, `results/panscale2/matches.json`, `results/horizon/extra_matches.json`). All of them lie 9 to 94 px below the skyline, which on flat ground with a camera 1.4 m up is roughly 70 m to 700 m away. I will not add or remove matches.
 
 ## What will be done
 
