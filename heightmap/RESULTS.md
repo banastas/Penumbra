@@ -94,3 +94,21 @@ The audit found the skyline crossing the lander about 3.0 m above the footpads, 
 - **Ground under the shadows** is not resolved. That is the 0.5° spread between the last two columns of the table.
 - **5931** (the shadow-lines frame, 16.8°) also looks roughly west. I did not recompute it. On that frame 1° of pitch moved the reading 0.82°, so the same skyline would bring it to about 15.9°. That is an estimate, not a measurement.
 - `hm_frames.py` and everything under "What the terrain does" were added after seeing the tilt.
+
+## Little West redone with the corrected station (added Dec 28, later)
+
+The check above placed the Little West station by guess at 55 m east and 4 m north of the lander. Two independent readings now agree it was about 10 m south instead: the photographer's own shadow in 5961 (54 m east, 10 m south, frame axis 287.5°) and the first terrain-match fit (59 m east, 10 m south, 285.8°). Code: `hm_lw.py`. Numbers: `little_west_redo.json`.
+
+| | As used above | Shadow station | Terrain-match station |
+|---|---|---|---|
+| Terrain raise over the pan | 0.52° | 0.37° | 0.35° |
+| Skyline due west | +1.14° | +1.11° | +1.05° |
+| Rise to the west, 10 m to 300 m | 1.31° | 1.34° | 1.36° |
+| Rise to the west, 10 m to 100 m | 2.20° | 1.89° | 1.61° |
+| 5961 corrected, level ground under the shadow | 16.89° | 16.93° | 17.01° |
+| 5961 corrected, rising ground | 17.52° | 17.47° | 17.47° |
+| Skyline crosses the lander at | 1.8 m | 1.9 m | 2.1 m |
+
+- **The head-top result does not change.** 5961 stays at 16.9° to 17.5°, and the seven-frame median stays at 15.8° to 16.3°.
+- **One score changes.** The terrain raise at Little West is now 0.35° to 0.37°, against the photographs' 0.82°. That is 0.45° to 0.47° apart, just outside the 0.4° I called agreement. So prediction 3 moves from half held to missed, and "the raise at Little West is confirmed" above is too strong. Prediction 2 (0.3° to 0.9°) still holds.
+- The skyline's crossing of the lander moves a little toward the photograph's 2.4 m to 3.0 m and still falls short.
