@@ -128,6 +128,10 @@ The photographs and maps are not in this repository. They are large, and they ar
 - Sun position: JPL Horizons.
 - Radiation: the sources are listed in `results/radiation/RESULTS.md`.
 
+## License
+
+The code and write-ups are under the MIT License; see `LICENSE`. The photographs, scans, and maps are not part of this repository and keep their own terms.
+
 ## Known limits
 
 - After the terrain correction the head-top readings are still 0.7° to 1.2° above the top of the Sun's range. That remainder is unexplained, and about the size of what the method cannot resolve. 5961 is the highest, at 16.9° to 17.5°.
