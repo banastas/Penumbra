@@ -1,0 +1,283 @@
+{
+ "5882": {
+  "head": 16.922284130481728,
+  "skyline_above_level_needed": 1.4757352854221608,
+  "stretches": {
+   "left half": {
+    "roll": 0.6095937750591472,
+    "pitch": -0.15450471459875104,
+    "points": 200
+   },
+   "right half": {
+    "roll": 0.15184426729385853,
+    "pitch": 0.055335451252561896,
+    "points": 163
+   },
+   "left third": {
+    "roll": 0.5052953635798539,
+    "pitch": -0.1209575126215201,
+    "points": 133
+   },
+   "middle third": {
+    "roll": -1.0889177192334156,
+    "pitch": -0.029733557729794136,
+    "points": 96
+   },
+   "right third": {
+    "roll": 0.13175086831920546,
+    "pitch": 0.045471294468399925,
+    "points": 133
+   }
+  },
+  "points": 362,
+  "covered_from": 148.0,
+  "covered_to": 944.0,
+  "per_degree": 1.2319490742470318,
+  "if_raised_like_little_west": 15.91462190733687,
+  "if_raised_like_lander": 15.44715439332411
+ },
+ "5906": {
+  "head": 15.8885481948061,
+  "skyline_above_level_needed": 0.6361237588889708,
+  "stretches": {
+   "left half": {
+    "roll": 0.8124366214938461,
+    "pitch": -0.1987309296484554,
+    "points": 200
+   },
+   "right half": {
+    "roll": 0.14377748307710353,
+    "pitch": 0.06257086026315584,
+    "points": 200
+   },
+   "left third": {
+    "roll": 1.0945486536673146,
+    "pitch": -0.28140616745252345,
+    "points": 134
+   },
+   "middle third": {
+    "roll": -1.1037258179830869,
+    "pitch": -0.050765925570676274,
+    "points": 134
+   },
+   "right third": {
+    "roll": 0.6503078673129585,
+    "pitch": 0.2083012022507571,
+    "points": 134
+   }
+  },
+  "points": 400,
+  "covered_from": 153.0,
+  "covered_to": 951.0,
+  "per_degree": 1.24179507461057,
+  "if_raised_like_little_west": 14.872810889252195,
+  "if_raised_like_lander": 14.401663518463042,
+  "pan": "lander",
+  "own_vs_plane": [
+   -1.3442751335890093,
+   -0.7263394870864843
+  ],
+  "own_vs_cone_level": [
+   0.036121370386934915,
+   -1.1738791491629392
+  ],
+  "head_with_pan_plane": 15.04511888652034,
+  "head_with_cone_level": 14.428040479574168
+ },
+ "5928": {
+  "head": 17.16788376921057,
+  "skyline_above_level_needed": 1.744251698318294,
+  "stretches": {
+   "left half": {
+    "roll": 0.4898204793705454,
+    "pitch": -0.16236731387651326,
+    "points": 93
+   },
+   "right half": {
+    "roll": -0.5420629957672158,
+    "pitch": 0.08745030844869178,
+    "points": 68
+   },
+   "left third": {
+    "roll": 0.04430143080630966,
+    "pitch": 0.0010274875768019331,
+    "points": 62
+   },
+   "middle third": {
+    "roll": -0.18775389466649983,
+    "pitch": 0.00849611313871812,
+    "points": 61
+   },
+   "right third": {
+    "roll": -0.17276587383538722,
+    "pitch": 0.04844402508562917,
+    "points": 37
+   }
+  },
+  "points": 160,
+  "covered_from": 152.0,
+  "covered_to": 520.0,
+  "per_degree": 1.1812323977326784,
+  "if_raised_like_little_west": 16.201703491031395,
+  "if_raised_like_lander": 15.75348401017318
+ },
+ "5930": {
+  "head": 16.996746008581727,
+  "skyline_above_level_needed": 1.5360326753425397,
+  "stretches": {
+   "left half": {
+    "roll": -0.0312667694912665,
+    "pitch": 0.022239528602158387,
+    "points": 194
+   },
+   "right half": {
+    "roll": -0.3829403239048548,
+    "pitch": -0.09541729930033682,
+    "points": 168
+   },
+   "left third": {
+    "roll": -0.6979320029832345,
+    "pitch": 0.21689271939317045,
+    "points": 129
+   },
+   "middle third": {
+    "roll": 0.5072712029029163,
+    "pitch": -0.042848870772125736,
+    "points": 131
+   },
+   "right third": {
+    "roll": -0.6718751697299163,
+    "pitch": -0.17070132378056435,
+    "points": 103
+   }
+  },
+  "points": 361,
+  "covered_from": 146.0,
+  "covered_to": 926.0,
+  "per_degree": 1.2315833233798514,
+  "if_raised_like_little_west": 15.989384499223274,
+  "if_raised_like_lander": 15.52205173736096
+ },
+ "5941": {
+  "head": 17.077423331640162,
+  "skyline_above_level_needed": 1.6118655714772103,
+  "stretches": {
+   "left half": {
+    "roll": -0.7128640490879739,
+    "pitch": 0.1708659194468911,
+    "points": 189
+   },
+   "right half": {
+    "roll": 0.03698403720749238,
+    "pitch": -0.015360151617279882,
+    "points": 192
+   },
+   "left third": {
+    "roll": -0.9449948817104261,
+    "pitch": 0.23715145792646553,
+    "points": 125
+   },
+   "middle third": {
+    "roll": 0.7312570564035616,
+    "pitch": 0.04073937354958446,
+    "points": 128
+   },
+   "right third": {
+    "roll": -0.21257153942592294,
+    "pitch": -0.08336685521760501,
+    "points": 128
+   }
+  },
+  "points": 381,
+  "covered_from": 149.0,
+  "covered_to": 915.0,
+  "per_degree": 1.2231057418593192,
+  "if_raised_like_little_west": 16.07699648949892,
+  "if_raised_like_lander": 15.612879261768116
+ },
+ "5961": {
+  "head": 18.28420878142501,
+  "skyline_above_level_needed": 2.7166393620018425,
+  "stretches": {
+   "left half": {
+    "roll": -0.06752335356188555,
+    "pitch": -0.017852161763643792,
+    "points": 134
+   },
+   "right half": {
+    "roll": 0.6681782762098207,
+    "pitch": 0.1680996127929415,
+    "points": 147
+   },
+   "left third": {
+    "roll": 0.15476517738314355,
+    "pitch": -0.0694660155651956,
+    "points": 76
+   },
+   "middle third": {
+    "roll": -0.7649131195252434,
+    "pitch": -0.0001746485378273377,
+    "points": 89
+   },
+   "right third": {
+    "roll": 0.41106834230624534,
+    "pitch": 0.08517570367548544,
+    "points": 118
+   }
+  },
+  "points": 281,
+  "covered_from": 238.0,
+  "covered_to": 940.0,
+  "per_degree": 1.1621412492082221,
+  "if_raised_like_little_west": 17.333664735552215,
+  "if_raised_like_lander": 16.892635423042886,
+  "pan": "little_west",
+  "own_vs_plane": [
+   -0.8352736511613856,
+   -0.305804260835254
+  ],
+  "own_vs_cone_level": [
+   -0.06639548872087309,
+   -0.8900900377134704
+  ],
+  "head_with_pan_plane": 17.62754324986067,
+  "head_with_cone_level": 17.226274690700414
+ },
+ "5962": {
+  "head": 17.891334159103636,
+  "skyline_above_level_needed": 2.364603032709965,
+  "stretches": {
+   "left half": {
+    "roll": 0.45670992167938573,
+    "pitch": -0.12299330030236244,
+    "points": 157
+   },
+   "right half": {
+    "roll": -0.10033686602730141,
+    "pitch": -0.031644709109784674,
+    "points": 146
+   },
+   "left third": {
+    "roll": 0.5511545771903186,
+    "pitch": -0.15279870499223036,
+    "points": 134
+   },
+   "middle third": {
+    "roll": -0.335826325473386,
+    "pitch": -0.010794183251954914,
+    "points": 48
+   },
+   "right third": {
+    "roll": -0.3305362540189707,
+    "pitch": -0.10514138451481392,
+    "points": 123
+   }
+  },
+  "points": 303,
+  "covered_from": 146.0,
+  "covered_to": 944.0,
+  "per_degree": 1.1725191495113627,
+  "if_raised_like_little_west": 16.932294827676703,
+  "if_raised_like_lander": 16.487345180895062
+ }
+}
