@@ -14,8 +14,9 @@ Started Dec 27, 2026. Last updated Dec 28, 2026. Notes and the running log are i
 - No test has met a "does not fit sunlight" rule that was written in advance and that the test had the power to judge. One test met its rules on paper (four frames, shadow lines) and turned out too weak to carry any conclusion.
 - The Sun stood 14.1° to 15.1° above the site during the moonwalk (JPL Horizons). Two unrelated methods read the light at about 17°.
 - About half of that gap is the ground. NASA's orbiter height map shows the site tilts: seen from the lander, the skyline is about 1° above level to the west, and every frame that read 17° looks west. Corrected for that, the head-top readings have a median of 15.8° to 16.3°.
-- The rest is inside the method's own uncertainty (about ±1.5°) but all on the high side, so it is not called explained. The main thing left is the body measurements used by the head-top method.
+- The rest (0.7° to 1.2°) is about the size of what the method cannot resolve, and all on the high side, so it is not called explained. The body measurements were checked and do not close it: the assumed camera height was about right, and pose alone is worth about ±0.8°.
 - The readings no longer conflict with the Sun. That is not the same as showing the light was the Sun: a light placed where the Sun was would give the same numbers.
+- On the size of the scene: the far ground is not a flat backdrop. Features at the skyline slide between pan frames the way ground that continues to the skyline should. How far away the skyline is has not been measured, so a built set whose floor ends at a real rim is not ruled out by anything here.
 - The focal length has been checked from the pictures and is right to about 2%.
 - Many of my own predictions missed. Nearly all the misses were about how precise the methods would be.
 
@@ -48,6 +49,14 @@ Started Dec 27, 2026. Last updated Dec 28, 2026. Notes and the running log are i
 | Photographer's shadow | 5882, 5906, 5930, 5941, 5961 | Head-top method reads 15.9° to 18.3°, median 17.0°. It depends on body measurements and level ground, neither pinned down. An automatic fit to the glow around the shadow read 14.6° but failed its validation, so it is not counted. No difference at the 2.5° threshold between a frame 65 m from the lander and frames beside it. | `ps/RESULTS.md` |
 | Horizon audit | The seven head-top frames, and two pans (5956 to 5961, 5906 to 5911) | Each frame's skyline is measured consistently. Fitting the pans' skylines together gave a skyline raised all round, by 0.8° at Little West crater and 1.2° beside the lander. I had predicted none. The height map below did not confirm the lander figure. | `horizon/RESULTS.md` |
 | Height map check | The same, against the LRO height map (2 m per pixel) | The site tilts: skyline about 1° above level to the west, about 0.8° below level to the east. The all-round raise is 0.2° beside the lander (not the photographs' 1.2°) and 0.5° at Little West. Corrected for the western skyline, the head-top median is 15.8° to 16.3°, was 17.1°. The skyline's bumps did not match the terrain's, which at this resolution shows nothing either way. | `heightmap/RESULTS.md` |
+| Body measurements | 5873, 5874, 5875, 5902, 5903 (Aldrin standing) | Three blind markers. The assumed camera height (0.737 of helmet-top height) sits at the chest unit's top edge (0.745), so the corrected median barely moves: 15.6°, or 15.1° with the lens 5 cm higher. Markers agree within 0.009; frames differ by 0.086 from pose, about ±0.8° in the reading. Does not close the remainder. No published lens height found. | `body/RESULTS.md` |
+
+### The size of the scene
+
+| Test | Frames | Result | Write-up |
+|---|---|---|---|
+| Scene size | Two pans (5956 to 5961, 5906 to 5914), 506 matched features | The far ground is not a flat backdrop. A painted or projected surface at 100 m, 150 m, or 200 m is ruled out in every variant tried; 400 m at the lander pan only. Cannot show how far the skyline is, or rule out a floor that ends at a real rim against black. Camera movement came out over my 60 cm bound in 2 of 11 pairs, so the meters are soft. | `scene/RESULTS.md` |
+| Skyline distance from two stations | The same two pans, about 55 m apart | Inconclusive. No match between the two skylines beat a match against one of them mirrored or upside down. The first attempt's 4 "clear matches" were chance; its bar had no control. The mare's skyline has no detail: bumps under 2° wide are 0.3 px to 3.3 px. | `skyline2/RESULTS.md` |
 
 ### Checks on the method
 
@@ -61,7 +70,7 @@ Started Dec 27, 2026. Last updated Dec 28, 2026. Notes and the running log are i
 
 Every test's predictions are in `predictions/`, each pushed before its measurement.
 
-What none of this can show: that the people in the photographs travelled there in the spacecraft. A scene staged and shot straight onto the film would pass the grain check. The light and terrain tests are the ones that speak to where the exposure was made.
+What none of this can show: that the people in the photographs travelled there in the spacecraft. A scene staged and shot straight onto the film would pass the grain check. The light, terrain, and scene-size tests are the ones that speak to where the exposure was made.
 
 ## Layout
 
@@ -87,8 +96,11 @@ Scripts sit at the top level and are run from here. The scan folders are ignored
 | `pan_clean.py`, `pan_clean_geo.py`, `pan_clean_real.py` | Scale from a pan, clean rerun |
 | `hz.py`, `hz_real.py`, `hz_link.py`, `hz_frames.py`, `hz_dist.py` | Horizon audit: cone fit, the two pans, linking 5906, the seven frames, lens distortion |
 | `dtm.py`, `hm.py`, `hm_frames.py` | Height map check: map reader, terrain skyline against the photographs, the seven frames |
+| `body_score.py` | Body measurements: scores the blind markers and recomputes the head-top readings |
+| `scene.py`, `scene_check.py` | Scene size: slide against depth below the skyline, and the checks added afterward |
+| `sd.py`, `sd2.py` | Skyline distance from two stations: first attempt, and the finer second one with controls |
 | `predictions/` | What each test expected, written before measuring |
-| `pilot/`, `real4/`, `synth/` to `synth3/`, `remark/`, `tilt/`, `ps/`, `panscale/`, `panscale2/`, `horizon/`, `heightmap/` | Results, marks, and scored numbers for each test |
+| `pilot/`, `real4/`, `synth/` to `synth3/`, `remark/`, `tilt/`, `ps/`, `panscale/`, `panscale2/`, `horizon/`, `heightmap/`, `body/`, `scene/`, `skyline2/` | Results, marks, and scored numbers for each test |
 | `prep.sh` | Rebuilds the BMP working copies from the downloaded files |
 | `dl/`, `dl2/`, `pan/`, `pan2/`, `ppl/` | 4400-pixel JPEGs from Wikimedia Commons (ignored) |
 | `lro/` | Orbiter image M175124932R, and the height map in `lro/dtm/` (ignored) |
@@ -106,14 +118,17 @@ No installs. NumPy comes from the Ghost project's environment, run with `-I`. Im
 
 ## Known limits
 
-- After the terrain correction the head-top readings are still 0.7° to 1.2° above the top of the Sun's range. That remainder is unexplained. 5961 is the highest, at 16.9° to 17.5°.
+- After the terrain correction the head-top readings are still 0.7° to 1.2° above the top of the Sun's range. That remainder is unexplained, and about the size of what the method cannot resolve. 5961 is the highest, at 16.9° to 17.5°.
+- The distance to the skyline is not measured. The scene-size test rules out a flat backdrop, not a physical set with a real rim. Such a set would have to be terrain to its edge, with a rim above eye level all round.
 - The shadow-lines reading on 5931 (16.8°) has not been recomputed against the height map. It also looks west; the estimate is about 15.9°.
 - The shadow methods are precise to about 3° at best. One fuzzy shadow mark can move a reading by several degrees.
-- The head-top method assumes a head 0.50 m above a chest-mounted camera. That is not sourced or measured.
+- The head-top method's camera height was measured only as a proportion, on Aldrin, standing for a photograph. Most head-top frames are Armstrong's shadow, taken while shooting. Where the lens sits on the chest unit has no source.
 - The height map cannot show the slope of the ground 5 m to 8 m from the photographer, where the shadows fall. That is the spread in the corrected median.
+- The Little West station is not pinned down. The photographer's shadow in 5961 puts it about 14 m south of the position used in the height map check, a 15° difference in that pan's compass zero.
+- The scene-size distances assume flat ground and a camera 1.4 m up. The shape result does not.
 - The lander's coordinates on the height map are from memory, and where five of the seven head-top frames were taken is not known. All were treated as taken at the lander.
 - The height map's own error is about a meter, which is 0.5° for ground 125 m away.
-- The photographed skyline's shape has not been shown to match the real terrain's. Two attempts (orbiter image, height map) had no power.
+- The photographed skyline's shape has not been shown to match the real terrain's. Three attempts (orbiter image, height map, one pan against the other) had no power.
 - The focal-length check rests on two pairs of frames. The lens's measured distortion was not found, and the horizon audit's all-round raise was probably part lens. The exact frame centre is unchecked.
 - The lamp-distance bounds (400 m from falloff, 250 m from position) each rest on one frame.
 - Feature picks in the first pan work and the orbiter map were by eye. Later tests use automatic matching or fresh blind markers.
